@@ -1,0 +1,15 @@
+OVERVIEW cards [["Total incidents","3"],["Awaiting review","1"],["Confirmed violations","1"],["Dismissed","1"]]
+OVERVIEW breakdown [["Missing helmet","1",["Needs review 0","Confirmed violation 1","Dismissed 0"]],["Missing safety vest","2",["Needs review 1","Confirmed violation 0","Dismissed 1"]]]
+HEALTH System onlineDB ok
+INCIDENT ROWS [["#3","Missing safety vest","61.7%","Dec 2, 2026, 11:36 PM","8964295-uhd_3840_2160_25fps.mp4 / Demo video camera","Frame 0 · 00:00.00","Needs review"],["#2","Missing safety vest","90.9%","Dec 2, 2026, 11:36 PM","construction.jpg / Demo camera 1","Still image","Dismissed"],["#1","Missing helmet","80.0%","Dec 2, 2026, 11:36 PM","construction.jpg / Demo camera 1","Still image","Confirmed violation"]]
+PAGINATION Showing 1–3 of 3
+FILTER type=missing_vest #3,#2
+EMPTY STATE No incidents match these filters
+DETAIL #3 image [ 'http://127.0.0.1:8000/incidents/3/evidence-image', 1280, 720 ]
+DETAIL #3 facts ["Violation | Missing safety vest (MISSING)","Model confidence | 61.7%","Detected at | Dec 2, 2026, 11:36 PM | 2026-12-02 21:36:49 UTC","Source | 8964295-uhd_3840_2160_25fps.mp4 | Demo video camera | Video file · source #2","Frame | Frame 0 at 00:00.00 into the video","Person | Person 2 · detector confidence 93.7%"]
+DETAIL #3 status Needs review
+DETAIL #1 review Confirmed as a PPE violation | Reviewer | Safety Officer | Reviewed | Dec 2, 2026, 11:36 PM | Note | Worker without helmet visible.
+DETAIL #2 review Dismissed by reviewer | Reviewer | Safety Officer | Reviewed | Dec 2, 2026, 11:36 PM | Note | Demo: dismissed for lifecycle test.
+NOT FOUND Incident #9999 does not exist
+LOADING skeleton rows 6
+CONSOLE ERRORS []

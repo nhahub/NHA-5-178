@@ -1,0 +1,96 @@
+{
+ "archive": "dataset/roboflow_ppe_v5/PPE.v5i.yolov8.zip",
+ "size_bytes": 557026088,
+ "sha256": "029b5b1246f3c84e17f3a28b31e99bb2c6231512815565ba848f6927673be05f",
+ "entries": 19351,
+ "files": 19351,
+ "dirs": 0,
+ "crc_test_first_bad": null,
+ "unsafe_paths": [],
+ "symlinks": [],
+ "encrypted": [],
+ "duplicate_names": [
+  "data.yaml"
+ ],
+ "uncompressed_total_bytes": 554782041,
+ "max_compression_ratio": 4.95,
+ "top_level": [
+  [
+   "README.dataset.txt",
+   1
+  ],
+  [
+   "README.roboflow.txt",
+   1
+  ],
+  [
+   "data.yaml",
+   3
+  ],
+  [
+   "test",
+   2008
+  ],
+  [
+   "train",
+   14048
+  ],
+  [
+   "valid",
+   3290
+  ]
+ ],
+ "by_dir_ext": [
+  [
+   " *.txt",
+   2
+  ],
+  [
+   " *.yaml",
+   3
+  ],
+  [
+   "test/images *.jpg",
+   1004
+  ],
+  [
+   "test/labels *.txt",
+   1004
+  ],
+  [
+   "train/images *.jpg",
+   7024
+  ],
+  [
+   "train/labels *.txt",
+   7024
+  ],
+  [
+   "valid/images *.jpg",
+   1645
+  ],
+  [
+   "valid/labels *.txt",
+   1645
+  ]
+ ],
+ "date_range": [
+  [
+   2026,
+   5,
+   1,
+   1,
+   33,
+   6
+  ],
+  [
+   2026,
+   5,
+   1,
+   1,
+   33,
+   16
+  ]
+ ],
+ "safe_to_extract": false
+}

@@ -1,0 +1,27 @@
+{
+ "status": "ready",
+ "requested_at": "2026-12-05T00:25:47Z",
+ "estimated_bytes": 67718851,
+ "started_at": "2026-12-05T00:25:47Z",
+ "frames_done": 783,
+ "finished_at": "2026-12-05T00:25:51Z",
+ "frames_total": 783,
+ "output": {
+  "width": 1092,
+  "height": 576,
+  "source_width": 1092,
+  "source_height": 576,
+  "fps": 25.0,
+  "frames": 783,
+  "frames_readback": 783,
+  "sample_fps": 2.0,
+  "analysed_frames": 63,
+  "held_frames": 720,
+  "not_analysed_frames": 0,
+  "undecodable_frames": 0,
+  "has_audio": false,
+  "codec": "H.264 (Windows Media Foundation)",
+  "bytes": 60059812,
+  "render_seconds": 3.5
+ }
+}

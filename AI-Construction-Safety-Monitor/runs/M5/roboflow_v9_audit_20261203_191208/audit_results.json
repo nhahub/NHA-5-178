@@ -1,0 +1,801 @@
+{
+ "archive": "dataset/roboflow_ppe_v9/PPE.v9i.yolov8.zip",
+ "data_yaml": {
+  "train": "../train/images",
+  "val": "../valid/images",
+  "test": "../test/images",
+  "nc": 5,
+  "names": [
+   "helmet",
+   "no helmet",
+   "no-vest",
+   "person",
+   "vest"
+  ],
+  "roboflow": {
+   "workspace": "yolo-lcvp8",
+   "project": "ppe-i5d8n",
+   "version": 9,
+   "license": "CC BY 4.0",
+   "url": "https://universe.roboflow.com/yolo-lcvp8/ppe-i5d8n/dataset/9"
+  }
+ },
+ "names": {
+  "0": "helmet",
+  "1": "no helmet",
+  "2": "no-vest",
+  "3": "person",
+  "4": "vest"
+ },
+ "seconds": 143.8,
+ "problems_counts": {
+  "tiny_box_lt_3px": 1,
+  "contradictory_overlap_iou_gt_0.6": 3,
+  "duplicate_box_same_class_iou_gt_0.9": 7
+ },
+ "problems_examples": {
+  "tiny_box_lt_3px": [
+   "train/000217_jpg.rf.0db0c8647f63c5b45b1c5631c6813daa.txt:27"
+  ],
+  "contradictory_overlap_iou_gt_0.6": [
+   "train/002109_jpg.rf.7739303e9af0f4e247d74165b6057d3f: ['helmet', 'no helmet']",
+   "train/002686_jpg.rf.b13ad2ad386b0cda859c31c883235ebe: ['helmet', 'no helmet']",
+   "test/003385_jpg.rf.b97d32e5822bddc77ff2af5140278760: ['helmet', 'no helmet']"
+  ],
+  "duplicate_box_same_class_iou_gt_0.9": [
+   "train/002433_jpg.rf.4d8e9631cd0535b7e4828dfa1db7fdb0",
+   "train/006043_jpg.rf.680f9d90addd4cdf4b65fb29a5d66170",
+   "train/006043_jpg.rf.680f9d90addd4cdf4b65fb29a5d66170",
+   "train/006049_jpg.rf.faad760bca62d1994827cc0138155f81",
+   "train/006049_jpg.rf.faad760bca62d1994827cc0138155f81",
+   "train/006049_jpg.rf.faad760bca62d1994827cc0138155f81",
+   "train/006049_jpg.rf.faad760bca62d1994827cc0138155f81"
+  ]
+ },
+ "label_row_field_counts": {
+  "5": 26898
+ },
+ "split_stats": {
+  "train": {
+   "images": 4570,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 11653,
+    "no-vest": 2572,
+    "person": 1634,
+    "no helmet": 1457,
+    "vest": 1864
+   },
+   "images_containing_class": {
+    "person": 501,
+    "no-vest": 613,
+    "helmet": 3764,
+    "vest": 844,
+    "no helmet": 441
+   },
+   "boxes_per_image_mean": 4.2,
+   "boxes_per_image_max": 43,
+   "top_image_sizes": {
+    "640x640": 4570
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 264,
+    "+torso+person": 8,
+    "head+person": 229,
+    "head": 2894,
+    "head+torso": 386,
+    "+torso": 789
+   }
+  },
+  "valid": {
+   "images": 1036,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 2588,
+    "no-vest": 504,
+    "person": 317,
+    "vest": 440,
+    "no helmet": 317
+   },
+   "images_containing_class": {
+    "person": 102,
+    "no-vest": 120,
+    "helmet": 857,
+    "vest": 186,
+    "no helmet": 88
+   },
+   "boxes_per_image_mean": 4.02,
+   "boxes_per_image_max": 34,
+   "top_image_sizes": {
+    "640x640": 1036
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 48,
+    "+torso+person": 1,
+    "head+person": 53,
+    "head": 678,
+    "+torso": 178,
+    "head+torso": 78
+   }
+  },
+  "test": {
+   "images": 885,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 2252,
+    "no-vest": 434,
+    "person": 301,
+    "no helmet": 213,
+    "vest": 352
+   },
+   "images_containing_class": {
+    "person": 98,
+    "no-vest": 111,
+    "helmet": 722,
+    "no helmet": 71,
+    "vest": 169
+   },
+   "boxes_per_image_mean": 4.01,
+   "boxes_per_image_max": 35,
+   "top_image_sizes": {
+    "640x640": 885
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 58,
+    "head+person": 37,
+    "+torso+person": 3,
+    "head": 568,
+    "+torso": 157,
+    "head+torso": 62
+   }
+  },
+  "ALL": {
+   "images": 6491,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 16493,
+    "no-vest": 3510,
+    "person": 2252,
+    "no helmet": 1987,
+    "vest": 2656
+   },
+   "images_containing_class": {
+    "person": 701,
+    "no-vest": 844,
+    "helmet": 5343,
+    "vest": 1199,
+    "no helmet": 600
+   },
+   "boxes_per_image_mean": 4.14,
+   "boxes_per_image_max": 43,
+   "top_image_sizes": {
+    "640x640": 6491
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 370,
+    "+torso+person": 12,
+    "head+person": 319,
+    "head": 4140,
+    "head+torso": 526,
+    "+torso": 1124
+   }
+  }
+ },
+ "box_geometry": {
+  "helmet": {
+   "n": 16493,
+   "h_over_w_median": 1.71,
+   "h_over_w_iqr": [
+    1.49,
+    1.93
+   ],
+   "area_pct_median": 0.831,
+   "small_lt_1pct": 9157,
+   "long_side_px_p5_median": [
+    33.0,
+    77.0
+   ]
+  },
+  "no helmet": {
+   "n": 1987,
+   "h_over_w_median": 1.75,
+   "h_over_w_iqr": [
+    1.53,
+    1.96
+   ],
+   "area_pct_median": 0.569,
+   "small_lt_1pct": 1445,
+   "long_side_px_p5_median": [
+    33.0,
+    64.0
+   ]
+  },
+  "no-vest": {
+   "n": 3510,
+   "h_over_w_median": 1.85,
+   "h_over_w_iqr": [
+    1.52,
+    2.23
+   ],
+   "area_pct_median": 2.199,
+   "small_lt_1pct": 838,
+   "long_side_px_p5_median": [
+    50.1,
+    129.9
+   ]
+  },
+  "person": {
+   "n": 2252,
+   "h_over_w_median": 3.08,
+   "h_over_w_iqr": [
+    2.08,
+    4.28
+   ],
+   "area_pct_median": 7.091,
+   "small_lt_1pct": 162,
+   "long_side_px_p5_median": [
+    93.3,
+    314.0
+   ]
+  },
+  "vest": {
+   "n": 2656,
+   "h_over_w_median": 1.71,
+   "h_over_w_iqr": [
+    1.2,
+    2.34
+   ],
+   "area_pct_median": 5.067,
+   "small_lt_1pct": 393,
+   "long_side_px_p5_median": [
+    54.0,
+    194.0
+   ]
+  }
+ },
+ "head_box_width_over_person_width_median": 0.479,
+ "person_heuristics": {
+  "person_boxes": 2252,
+  "images_with_person": 701,
+  "images_with_ppe_labels_but_no_person": 5790,
+  "person_without_head_label": 201,
+  "person_without_torso_label": 1122,
+  "head_label_outside_any_person": 98,
+  "torso_label_outside_any_person": 22,
+  "person_without_head_label_person_ge_1pct": 127,
+  "person_without_torso_label_person_ge_1pct": 1005
+ },
+ "duplicates": {
+  "exact_sha_groups": 5,
+  "exact_sha_cross_split_groups": 2,
+  "exact_examples": [
+   [
+    "train/00060_jpg.rf.962dfd28d1f4f10ec0bcdb02242db161.jpg",
+    "train/00060_jpg.rf.b39d53b51b44aa6b0e8361dfb5264f5d.jpg"
+   ],
+   [
+    "train/image_226_jpg.rf.45c66c26727fcf8735c239832fadd2bf.jpg",
+    "test/image_226_jpg.rf.0c67d8b8b486a33e3f7c0c93629a4335.jpg"
+   ],
+   [
+    "train/image_300_jpg.rf.a76c18a441bc878b0f4b0ec8f50c7202.jpg",
+    "train/image_300_jpg.rf.fd0475dc20e12c507aac2e260ffd654e.jpg"
+   ],
+   [
+    "train/ppe_0941_jpg.rf.212c41e8a720b1a045d2956493b4e0d0.jpg",
+    "valid/ppe_0941_jpg.rf.86e5c2e44f1c2be92902a3ff542560dc.jpg"
+   ],
+   [
+    "train/r336_jpg.rf.58ed67ecab82b4897d25c53812309af4.jpg",
+    "train/r336_jpg.rf.c648fb0d03a99f11aab4a85b46787301.jpg"
+   ]
+  ],
+  "roboflow_source_stems_in_multiple_splits": 200,
+  "source_stem_examples": {
+   "00014": [
+    "test",
+    "train"
+   ],
+   "00020": [
+    "test",
+    "train"
+   ],
+   "00035": [
+    "test",
+    "train"
+   ],
+   "00052": [
+    "test",
+    "train"
+   ],
+   "00085": [
+    "train",
+    "valid"
+   ],
+   "00090": [
+    "train",
+    "valid"
+   ],
+   "00091": [
+    "test",
+    "train"
+   ],
+   "00095": [
+    "test",
+    "train"
+   ],
+   "00096": [
+    "test",
+    "train"
+   ],
+   "00097": [
+    "train",
+    "valid"
+   ],
+   "00098": [
+    "train",
+    "valid"
+   ],
+   "00105": [
+    "train",
+    "valid"
+   ],
+   "00125": [
+    "train",
+    "valid"
+   ],
+   "00131": [
+    "test",
+    "train"
+   ],
+   "00137": [
+    "train",
+    "valid"
+   ],
+   "00173": [
+    "train",
+    "valid"
+   ],
+   "00186": [
+    "test",
+    "train"
+   ],
+   "00190": [
+    "test",
+    "train",
+    "valid"
+   ],
+   "00225": [
+    "test",
+    "train"
+   ],
+   "00236": [
+    "test",
+    "train"
+   ]
+  },
+  "source_stems_with_multiple_images": 379,
+  "near_dup_pairs_phash8_dhash12": 4598,
+  "near_dup_pairs_strict_phash4_dhash6": 2189,
+  "near_dup_groups": 338,
+  "near_dup_groups_cross_split": 182,
+  "leakage_counts": {
+   "test_images_with_near_dup_in_train": 132,
+   "valid_images_with_near_dup_in_train": 136,
+   "test_images_with_near_dup_in_valid": 66
+  },
+  "cross_split_group_examples": [
+   [
+    "train/00014_jpg.rf.3e6fd6ef630cc80a54ff75f93c79a141.jpg",
+    "test/00014_jpg.rf.b7ac202b1db900e8c7fd301e5d9f8d0b.jpg"
+   ],
+   [
+    "train/000202_jpg.rf.39a90d7236319cbe6125ce3b68971a32.jpg",
+    "train/001412_jpg.rf.1d28d43cfd8e70a6fe8f627b7cdd6014.jpg",
+    "valid/003190_jpg.rf.e8515d695f421539e6ff393a3429633c.jpg"
+   ],
+   [
+    "train/00020_jpg.rf.814bcbaccc5b8fbfdb7c8b676b1edbfb.jpg",
+    "test/00020_jpg.rf.d9306de27176be581fc88e4288f8e95a.jpg"
+   ],
+   [
+    "train/000217_jpg.rf.0db0c8647f63c5b45b1c5631c6813daa.jpg",
+    "valid/000372_jpg.rf.8cdb4d82f2267db538148fa28a23d586.jpg"
+   ],
+   [
+    "train/000314_jpg.rf.a5287c5f6b200e576c61bcd225c3cc24.jpg",
+    "valid/005552_jpg.rf.445ff3a255589d9686a889bc8f35b34d.jpg"
+   ],
+   [
+    "train/00035_jpg.rf.80e47bd56fe636823fc881a63e8770bc.jpg",
+    "test/00035_jpg.rf.56a09cea5b430bde9cbae3a5efcfc360.jpg"
+   ],
+   [
+    "train/000397_jpg.rf.3451686bd776cac8b0f55068b4648be2.jpg",
+    "valid/002637_jpg.rf.8cd4919b07fd073ba39bb69ceb5f3f6d.jpg",
+    "test/003433_jpg.rf.662b0240aea6a3ae89e2b621108f0f69.jpg"
+   ],
+   [
+    "train/000477_jpg.rf.0eb6b09b84ee8a10c0ee3b0e39b71532.jpg",
+    "test/002937_jpg.rf.89b954b2e386f737f9ea8666bcc67402.jpg"
+   ],
+   [
+    "train/00052_jpg.rf.b11cc63361f9444b1d3ad66b63df5713.jpg",
+    "test/00052_jpg.rf.ef818756095472c8774fc2fa08ec5af5.jpg"
+   ],
+   [
+    "train/000610_jpg.rf.344986888aa823b2257899bc920133ee.jpg",
+    "test/007021_jpg.rf.44299b0ee222eb2cfad7e67c95e9ae3c.jpg"
+   ],
+   [
+    "train/000629_jpg.rf.0f6bbfe9af52b4007080e3fa47c495d4.jpg",
+    "test/006202_jpg.rf.b259751ef446983681c2bad5b77bd31f.jpg"
+   ],
+   [
+    "train/000641_jpg.rf.dc243bd86d65e24194cc49689b134394.jpg",
+    "valid/000364_jpg.rf.06fd2c45ea71967a80d268f899d258e7.jpg"
+   ],
+   [
+    "train/000782_jpg.rf.64e4bf5cc598f33b1fbb684f24f0b4dd.jpg",
+    "valid/004647_jpg.rf.d94e92eb9996a080fe1fe37421183e8c.jpg"
+   ],
+   [
+    "train/000807_jpg.rf.083cc6e739545d0978960e6b1375f4e0.jpg",
+    "test/003084_jpg.rf.a6bcb6c4b6bf97f5b4751c1d92aa6b01.jpg"
+   ],
+   [
+    "train/000833_jpg.rf.c0096b849e783eec83c1a6d0591a84a2.jpg",
+    "test/004542_jpg.rf.10ff2bd51d67837d447d384aa55fa760.jpg"
+   ],
+   [
+    "train/00085_jpg.rf.41cce2eca69604bb02b5d5ae085b3f96.jpg",
+    "valid/00085_jpg.rf.7c0c2d340d83aa8a47a2e12361c18c14.jpg"
+   ],
+   [
+    "train/00090_jpg.rf.9f1f28d51b9394121064abf000ef429a.jpg",
+    "valid/00090_jpg.rf.f6c3370097094d08786b59fd517b530b.jpg"
+   ],
+   [
+    "train/00091_jpg.rf.778c7a59200b545c099d5d3a8c786260.jpg",
+    "test/00091_jpg.rf.aa6f68278e322177f72a8b57d5628ab4.jpg"
+   ],
+   [
+    "train/000960_jpg.rf.dbabe34f198cae29f3778fefef1f9287.jpg",
+    "valid/005139_jpg.rf.6b32193f2aa12b65534fe44f117951e5.jpg"
+   ],
+   [
+    "train/00096_jpg.rf.70e44da8e73c1a082f1d271d40698dd9.jpg",
+    "train/00096_jpg.rf.cba031f22386174abcd75e3d97a42c2f.jpg",
+    "test/00096_jpg.rf.de355f7e2e8a2ee7a24047b283fe7db4.jpg"
+   ],
+   [
+    "train/00097_jpg.rf.fd828a3d7fec4f385deb6f5eb9e3a8d0.jpg",
+    "valid/00097_jpg.rf.c794272f3f86262d307b4a477a673787.jpg"
+   ],
+   [
+    "train/00098_jpg.rf.02921205c8cdc96ce0e376453d41bc23.jpg",
+    "valid/00098_jpg.rf.fd89891a7c2b07d211dbfd2d76f98486.jpg"
+   ],
+   [
+    "train/001106_jpg.rf.0ff75eb57f8faa78f1c94b956040a7d8.jpg",
+    "valid/002996_jpg.rf.76fcba77fd64e4d3f94021cbcc0d8701.jpg"
+   ],
+   [
+    "train/001170_jpg.rf.0717113f0c5bc54a05c2f1d0bde92117.jpg",
+    "test/000407_jpg.rf.c9217b17c6162e17bcec066d9152ae36.jpg"
+   ],
+   [
+    "train/001272_jpg.rf.12fd9bb2efde57ce6309984845977a3c.jpg",
+    "test/001045_jpg.rf.04a4dedf8157cf6faa93db2c55001b35.jpg"
+   ],
+   [
+    "train/00131_jpg.rf.f20e4f2887f6bacdeaa10e7aebcd5676.jpg",
+    "train/00131_jpg.rf.fb49ff48c42f887fbaeaf48ac0959a0c.jpg",
+    "test/00131_jpg.rf.1c309b68a2bdfad568fe151061e10a1e.jpg"
+   ],
+   [
+    "train/00137_jpg.rf.2c79522e0f9a687771a4f5e63296cc32.jpg",
+    "valid/00137_jpg.rf.f282910628509f1132907835b3830928.jpg"
+   ],
+   [
+    "train/001383_jpg.rf.02c1e3db0c08019ace30416aef8b78cf.jpg",
+    "valid/000105_jpg.rf.2ad94b13860b0d6f9e1e658f770da2d4.jpg"
+   ],
+   [
+    "train/001402_jpg.rf.ee7f3dbcf34293c9e9a312148d28bbca.jpg",
+    "valid/005194_jpg.rf.ed1f3ff5d62b0a70651b63e44e84b96d.jpg"
+   ],
+   [
+    "train/001475_jpg.rf.0c2a233cbb6cf4f2688e48f331d45d95.jpg",
+    "valid/003996_jpg.rf.8b52812e393202c6c3d3199ce1a03efa.jpg"
+   ]
+  ]
+ },
+ "overlap_with_current_project_dataset": {
+  "exact_sha_matches": 0,
+  "exact_examples": [],
+  "near_dup_pairs": 111,
+  "near_dup_by_split_pair": {
+   "v9_train->old_train": 58,
+   "v9_train->old_test": 11,
+   "v9_train->old_valid": 5,
+   "v9_valid->old_train": 12,
+   "v9_valid->old_valid": 3,
+   "v9_valid->old_test": 4,
+   "v9_test->old_train": 14,
+   "v9_test->old_test": 3,
+   "v9_test->old_valid": 1
+  },
+  "v9_images_with_near_dup_in_old": 107,
+  "near_dup_examples": [
+   [
+    "train",
+    "000202_jpg.rf.39a90d7236319cbe6125ce3b68971a32.jpg",
+    "train",
+    "02565_jpg.rf.b5fa0017c3f57622d45c2f9fbc77874d.jpg",
+    8,
+    4
+   ],
+   [
+    "train",
+    "000264_jpg.rf.050795deeb7d5cbad506093465150837.jpg",
+    "train",
+    "02785_jpg.rf.f450c75ccce0406b70ee8ffbec631fc6.jpg",
+    2,
+    1
+   ],
+   [
+    "train",
+    "000302_jpg.rf.0e884d34efa9ede6f07ca356459cf0d1.jpg",
+    "train",
+    "01063_jpg.rf.fd161ac137c49c18abd9dd92518105b8.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "000367_jpg.rf.bb3270725c528238b5a6740a35edaabc.jpg",
+    "train",
+    "00491_jpg.rf.f6e13b2a1c3ec3cca43ef1eefee7b455.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000386_jpg.rf.08a313c8ba1a84436631fa1f40565c81.jpg",
+    "train",
+    "02527_jpg.rf.ea163cb91580ce3a6e68a1de74e94c40.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000420_jpg.rf.6c23c134f684b6cf76d072ef39a0a3f6.jpg",
+    "train",
+    "02520_jpg.rf.b7af50554cec493bfded90d27cdce2f6.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000452_jpg.rf.5c6051fed6cd9237ce24908a5eb39c27.jpg",
+    "train",
+    "01185_jpg.rf.331706a0ebbd5c6589530028689415de.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000497_jpg.rf.aac5ca193951e3e898d0f3dde01e18f0.jpg",
+    "test",
+    "02627_jpg.rf.c2e6d9fee789467ee676e26c03409bac.jpg",
+    2,
+    0
+   ],
+   [
+    "train",
+    "000575_jpg.rf.a146d389554ca97c99c797a845f69e78.jpg",
+    "train",
+    "02597_jpg.rf.151eca4189be2030d19da4062ff7f91a.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000669_jpg.rf.da55154234068e6291d1db7c9d1a1bec.jpg",
+    "train",
+    "02654_jpg.rf.29e8d0249e356995960a6eaef246b37a.jpg",
+    4,
+    0
+   ],
+   [
+    "train",
+    "000704_jpg.rf.8a4a9172ab4cef209a3cabbd61c92516.jpg",
+    "train",
+    "00196_jpg.rf.8a2f5a3beb19458740c8a3e809e85c31.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000704_jpg.rf.8a4a9172ab4cef209a3cabbd61c92516.jpg",
+    "train",
+    "00524_jpg.rf.e73ac31c1f540a58662f63905f44e9c5.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000751_jpg.rf.7edffcf362057a915a2604a9e8ede356.jpg",
+    "train",
+    "00867_jpg.rf.4f5327b66a5dc58980a4e2626634fcb6.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000753_jpg.rf.672652b029a2b5bde7f89e338ed3857e.jpg",
+    "test",
+    "00907_jpg.rf.cd37ae1a7c2b3305afb2aca000ebd36f.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000753_jpg.rf.672652b029a2b5bde7f89e338ed3857e.jpg",
+    "test",
+    "helmet_jacket_01011_jpg.rf.4c1d161d4de2ed1923bb59ff07ce2ef1.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000788_jpg.rf.83b8dd7d1eebe624271ff528daacc1dd.jpg",
+    "train",
+    "02885_jpg.rf.2f3dd492b8eaad62e53a6349fe7543ae.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000807_jpg.rf.083cc6e739545d0978960e6b1375f4e0.jpg",
+    "train",
+    "03254_jpg.rf.29fb00c51879eada73dea593fa7c1c1a.jpg",
+    2,
+    0
+   ],
+   [
+    "train",
+    "000968_jpg.rf.10de42f19c86ee9dad723c3d8febeb21.jpg",
+    "train",
+    "00443_jpg.rf.0f2ec164056a204b435f7811a0e4158c.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001093_jpg.rf.db2d1b65af06d5b229fe8ded69e2593f.jpg",
+    "train",
+    "02762_jpg.rf.2c33edf85c3dcb7402de3ca51ff221e9.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001197_jpg.rf.0a9deb994e9f9895d211d09bde951cbe.jpg",
+    "train",
+    "02566_jpg.rf.11b613fb795b3777e8f288992760697d.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001248_jpg.rf.b2090c9569c2999da4c28352bbd42d28.jpg",
+    "test",
+    "00440_jpg.rf.844275071673d3808167fa8605d1ae7f.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "001365_jpg.rf.a59a57189edeafd490951f481dda5377.jpg",
+    "train",
+    "03185_jpg.rf.b79b2d6817c67dd412ae7c2598b24e7a.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "001412_jpg.rf.1d28d43cfd8e70a6fe8f627b7cdd6014.jpg",
+    "train",
+    "02565_jpg.rf.b5fa0017c3f57622d45c2f9fbc77874d.jpg",
+    8,
+    3
+   ],
+   [
+    "train",
+    "001475_jpg.rf.0c2a233cbb6cf4f2688e48f331d45d95.jpg",
+    "train",
+    "02604_jpg.rf.5cb68a02aa763fa43f6d7b9ea687e8bc.jpg",
+    4,
+    2
+   ],
+   [
+    "train",
+    "001515_jpg.rf.7c7cab37fccd7b26783869794c2221a5.jpg",
+    "train",
+    "02677_jpg.rf.7e2a0567a996a4cf3782a33b2cb2c344.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001524_jpg.rf.511192b8dd3ef309ef9f92586b16c5c7.jpg",
+    "train",
+    "02625_jpg.rf.081c44ec1c897f4f51bbfd88850767d3.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001526_jpg.rf.0d17a7eb03cbe6bcde7655a1690fef9c.jpg",
+    "valid",
+    "00212_jpg.rf.1fe249110927c430de0ee4ac19f65f70.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "001589_jpg.rf.901d26cd382cba39634111e3ce63d177.jpg",
+    "train",
+    "02657_jpg.rf.07fda2dc82cbfff4b4ba8343434383fc.jpg",
+    8,
+    6
+   ],
+   [
+    "train",
+    "001660_jpg.rf.a956da1384366c89d0d97eda9ed8c241.jpg",
+    "test",
+    "02592_jpg.rf.d51aba72f7037e3297a769cfcf53d7c6.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001682_jpg.rf.8cd08e23b34fbd3b25ee08bc303c4643.jpg",
+    "train",
+    "03272_jpg.rf.513ab730be9c357fd56b96af99463c43.jpg",
+    2,
+    1
+   ]
+  ],
+  "roboflow_stem_matches_by_split_pair": {
+   "v9_train->old_train": 54,
+   "v9_train->old_valid": 10,
+   "v9_train->old_test": 6,
+   "v9_valid->old_train": 17,
+   "v9_valid->old_valid": 1,
+   "v9_test->old_train": 11,
+   "v9_test->old_valid": 3,
+   "v9_test->old_test": 2
+  }
+ },
+ "contact_sheets": [
+  "random_train.jpg",
+  "random_valid.jpg",
+  "random_test.jpg",
+  "class_0_helmet.jpg",
+  "class_1_no_helmet.jpg",
+  "class_2_no-vest.jpg",
+  "class_3_person.jpg",
+  "class_4_vest.jpg",
+  "suspect_person_without_head_label.jpg",
+  "suspect_person_without_torso_label.jpg",
+  "near_duplicates_cross_split.jpg",
+  "overlap_with_old_dataset.jpg"
+ ]
+}

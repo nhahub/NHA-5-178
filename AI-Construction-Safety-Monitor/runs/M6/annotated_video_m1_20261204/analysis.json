@@ -1,0 +1,56 @@
+{
+ "319a72f3-34f3-4611-b01b-55a77d58b857": {
+  "source": "3840x2160 @ 25 fps",
+  "output": "1280x720 @ 25 fps",
+  "aspect_source": 1.7778,
+  "aspect_output": 1.7778,
+  "frames_compared": 195,
+  "stream_ended_together": true,
+  "frames_in_results_ok": 16,
+  "banner_counts": {
+   "analysed": 16,
+   "held": 179,
+   "not_analysed": 0
+  },
+  "banner_mismatches": [],
+  "banner_mismatch_count": 0,
+  "analysed_vs_results_mismatch_count": 0,
+  "alignment_boxes_checked": 32,
+  "alignment_failures": [],
+  "psnr_db_mean": 33.02,
+  "psnr_db_min": 31.83,
+  "psnr_frames": 39,
+  "bytes": 19584168,
+  "mib": 18.68,
+  "duration_s": 7.8,
+  "bitrate_mbit_s": 20.09,
+  "source_bytes": 23429894
+ },
+ "41a9fdcc-7b74-4c46-88f2-7d90263400af": {
+  "source": "3840x2160 @ 25 fps",
+  "output": "1280x720 @ 25 fps",
+  "aspect_source": 1.7778,
+  "aspect_output": 1.7778,
+  "frames_compared": 206,
+  "stream_ended_together": true,
+  "frames_in_results_ok": 17,
+  "banner_counts": {
+   "analysed": 17,
+   "held": 189,
+   "not_analysed": 0
+  },
+  "banner_mismatches": [],
+  "banner_mismatch_count": 0,
+  "analysed_vs_results_mismatch_count": 0,
+  "alignment_boxes_checked": 34,
+  "alignment_failures": [],
+  "psnr_db_mean": 32.86,
+  "psnr_db_min": 31.99,
+  "psnr_frames": 42,
+  "bytes": 21811499,
+  "mib": 20.8,
+  "duration_s": 8.24,
+  "bitrate_mbit_s": 21.18,
+  "source_bytes": 24134881
+ }
+}

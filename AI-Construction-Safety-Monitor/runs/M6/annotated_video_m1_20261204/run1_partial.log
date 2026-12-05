@@ -1,0 +1,7 @@
+First run (21:32-21:33 UTC): generation through the panel succeeded; the script then stopped at the frame grab.
+page_loaded: job header "Completed"; panel "Not generated" with "Generate annotated video"
+generation_requested: panel "Rendering / Drawing results on the video…"
+rendering_progress_seen: "frame 1 of 195, 0%"
+ready: secondsFromClick 7.343; 1280 x 720; 25 fps (195 frames, original rate); analysed/held/not analysed 16/179/0; 18.7 MiB; Audio None
+metadata: videoWidth 1280, videoHeight 720, duration 7.8, error null, canPlayType(avc1) "probably"
+stopped: canvas.toDataURL SecurityError (cross-origin video taints the canvas) -> replaced by element screenshots

@@ -1,0 +1,10 @@
+path: dataset/processed/PPE
+train: train_balanced/images
+val: valid/images
+test: test/images
+nc: 4
+names:
+  0: Helmet
+  1: NoHelmet
+  2: NoVest
+  3: Vest

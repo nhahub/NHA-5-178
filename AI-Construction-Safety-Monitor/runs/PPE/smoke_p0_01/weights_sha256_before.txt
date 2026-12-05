@@ -1,0 +1,4 @@
+949868ad6938a30ac1b380c25e0ceb6eebb17ece9fbf0a00953b453143503f23 *best.pt
+40ec20e979774f34d9efc4bbbe64321b569f5776a304f3e16bf4a9403ebc4e63 *best_416.pt
+f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36 *yolov8n.pt
+949868ad6938a30ac1b380c25e0ceb6eebb17ece9fbf0a00953b453143503f23 *../runs/detect/runs/PPE/balanced_30_epochs/weights/best.pt

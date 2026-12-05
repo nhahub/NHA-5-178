@@ -1,0 +1,55 @@
+{
+ "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+ "executable": "C:\\My Files\\depi-main\\depi-main\\AI-Construction-Safety-Monitor\\.venv-gpu\\Scripts\\python.exe",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "torch": "2.14.1+cu130",
+ "torchvision": "0.29.1+cu130",
+ "cuda_available": true,
+ "torch_cuda_version": "13.0",
+ "cudnn_version": 92400,
+ "arch_list": [
+  "sm_75",
+  "sm_80",
+  "sm_86",
+  "sm_90",
+  "sm_100",
+  "sm_120"
+ ],
+ "device": {
+  "count": 1,
+  "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "capability": "12.0",
+  "total_memory_gb": 7.93,
+  "multiprocessors": 26
+ },
+ "sm_supported_by_build": true,
+ "kernels": {
+  "matmul_fp32_max_rel_err": 2.1850530629308196e-06,
+  "conv2d_max_abs_err": 8.58306884765625e-06,
+  "autocast_fp16_dtype": "torch.float16",
+  "autocast_fp16_finite": true,
+  "matmul_2048_x20_gpu_s": 0.304,
+  "matmul_2048_x5_cpu_s": 0.287,
+  "passed": true
+ },
+ "ultralytics_smoke_test": {
+  "ultralytics": "8.4.202",
+  "weights": "best.pt (read-only)",
+  "images": 20,
+  "imgsz": 320,
+  "conf": 0.25,
+  "cpu_seconds_per_image": 0.0159,
+  "gpu_seconds_per_image": 0.0128,
+  "gpu_device_of_outputs": "cuda:0",
+  "detections_cpu": 92,
+  "detections_gpu": 92,
+  "matched_same_class_iou_gt_0.9": 92,
+  "unmatched": 0,
+  "min_iou_matched": 0.9984,
+  "max_conf_diff_matched": 0.00094,
+  "peak_gpu_memory_mb": 91.4,
+  "passed": true,
+  "best_pt_sha256_unchanged": true
+ },
+ "ALL_PASSED": true
+}

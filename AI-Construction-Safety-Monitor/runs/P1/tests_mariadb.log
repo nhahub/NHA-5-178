@@ -1,0 +1,37 @@
+### P1 DB tests on MariaDB 10.4.32 (mysql+pymysql://root@127.0.0.1:3306/safety_monitor_test?charset=utf8mb4) 2026-12-02T23:35:46+02:00
+test_consecutive_frames_keep_rules_deduplication (test_db.DuplicateTests.test_consecutive_frames_keep_rules_deduplication) ... ok
+test_new_episode_after_reset_is_a_new_incident (test_db.DuplicateTests.test_new_episode_after_reset_is_a_new_incident) ... ok
+test_same_analysis_stored_twice_is_not_duplicated (test_db.DuplicateTests.test_same_analysis_stored_twice_is_not_duplicated) ... ok
+test_same_incident_in_different_sources_is_kept (test_db.DuplicateTests.test_same_incident_in_different_sources_is_kept) ... ok
+test_failed_batch_stores_nothing_and_removes_evidence_files (test_db.IncidentCreationTests.test_failed_batch_stores_nothing_and_removes_evidence_files) ... ok
+test_incident_without_frame_has_no_image (test_db.IncidentCreationTests.test_incident_without_frame_has_no_image) ... ok
+test_only_unverified_model_output_can_be_created (test_db.IncidentCreationTests.test_only_unverified_model_output_can_be_created) ... ok
+test_rules_incident_is_stored_unverified_with_evidence_and_image_file (test_db.IncidentCreationTests.test_rules_incident_is_stored_unverified_with_evidence_and_image_file) ... ok
+test_filters (test_db.ListingTests.test_filters) ... ok
+test_pagination_newest_first (test_db.ListingTests.test_pagination_newest_first) ... ok
+test_confirm_and_dismiss_record_reviewer_once (test_db.ReviewLifecycleTests.test_confirm_and_dismiss_record_reviewer_once) ... ok
+test_unknown_incident (test_db.ReviewLifecycleTests.test_unknown_incident) ... ok
+test_database_rejects_invalid_review_status (test_db.SchemaTests.test_database_rejects_invalid_review_status) ... ok
+test_tables_and_constraints_exist (test_db.SchemaTests.test_tables_and_constraints_exist) ... ok
+test_invalid_query_parameters (test_incidents_api.ListingApiTests.test_invalid_query_parameters) ... C:\My Files\depi-main\depi-main\AI-Construction-Safety-Monitor\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+ok
+test_pagination_and_filters (test_incidents_api.ListingApiTests.test_pagination_and_filters) ... ok
+test_default_predict_response_is_unchanged_and_stores_nothing (test_incidents_api.PredictPersistenceTests.test_default_predict_response_is_unchanged_and_stores_nothing) ... ok
+test_health_reports_database (test_incidents_api.PredictPersistenceTests.test_health_reports_database) ... ok
+test_persist_without_database_is_rejected_before_inference (test_incidents_api.PredictPersistenceTests.test_persist_without_database_is_rejected_before_inference) ... ok
+test_persisted_incident_can_be_retrieved_with_evidence_image (test_incidents_api.PredictPersistenceTests.test_persisted_incident_can_be_retrieved_with_evidence_image) ... ok
+test_reuploading_the_same_image_does_not_duplicate (test_incidents_api.PredictPersistenceTests.test_reuploading_the_same_image_does_not_duplicate) ... ok
+test_unreachable_database_returns_503 (test_incidents_api.PredictPersistenceTests.test_unreachable_database_returns_503) ... ok
+test_confirm_then_dismiss_lifecycle (test_incidents_api.ReviewApiTests.test_confirm_then_dismiss_lifecycle) ... ok
+test_review_validation_and_not_found (test_incidents_api.ReviewApiTests.test_review_validation_and_not_found) ... ok
+test_unknown_route_and_method_use_error_shape (test_incidents_api.ReviewApiTests.test_unknown_route_and_method_use_error_shape) ... ok
+test_frame_errors_reset_deduplication_as_before (test_ingest_video.IngestVideoTests.test_frame_errors_reset_deduplication_as_before) ... ok
+test_one_episode_is_one_incident_and_reingest_adds_nothing (test_ingest_video.IngestVideoTests.test_one_episode_is_one_incident_and_reingest_adds_nothing) ... ok
+test_wrong_video_is_rejected (test_ingest_video.IngestVideoTests.test_wrong_video_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 5.808s
+
+OK
+EXIT 0

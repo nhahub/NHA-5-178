@@ -1,0 +1,9 @@
+settings ref: {'person_imgsz': 640, 'ppe_imgsz': 320, 'detection_conf': 0.25, 'association_conf': 0.5, 'region_overlap': 0.6, 'ambiguity_margin': 0.15}
+settings new: {'person_imgsz': 640, 'ppe_imgsz': 320, 'detection_conf': 0.25, 'association_conf': 0.5, 'region_overlap': 0.6, 'ambiguity_margin': 0.15}
+settings keys preserved: True
+construction.jpg: people ref=4 new=4; PPE ref=8 new=8; PPE classes identical=True; statuses identical=True; max conf diff=0.000000; max box diff px=0.0001
+   ref: [('UNKNOWN', 'PRESENT'), ('MISSING', 'MISSING'), ('PRESENT', 'PRESENT'), ('UNKNOWN', 'PRESENT')] 
+   new: [('UNKNOWN', 'PRESENT'), ('MISSING', 'MISSING'), ('PRESENT', 'PRESENT'), ('UNKNOWN', 'PRESENT')]
+scene_04.jpg: people ref=18 new=18; PPE ref=13 new=13; PPE classes identical=True; statuses identical=True; max conf diff=0.000000; max box diff px=0.0002
+incidents (new only; reference demo had no rules): 2 [('helmet', 'MISSING', 0.7997, 'unverified_model_output'), ('vest', 'MISSING', 0.9086, 'unverified_model_output')]
+all incidents unverified: True

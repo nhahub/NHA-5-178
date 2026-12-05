@@ -1,0 +1,13 @@
+{
+ "archive": "dataset/roboflow_ppe_v5/PPE.v5i.yolov8.zip",
+ "archive_sha256": "029b5b1246f3c84e17f3a28b31e99bb2c6231512815565ba848f6927673be05f",
+ "zip_entries": 19351,
+ "unique_names": 19349,
+ "duplicate_names_byte_identical": {
+  "data.yaml": {
+   "copies": 3,
+   "identical_sha256": "253c864e25838b9fd3895d6444c31383b03b3a603648eb2117137e8d22266d40"
+  }
+ },
+ "extracted_files": 19349
+}

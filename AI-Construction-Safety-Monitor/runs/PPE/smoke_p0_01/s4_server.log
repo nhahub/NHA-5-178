@@ -1,0 +1,16 @@
+INFO:     Started server process [9572]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:8568 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8568 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8568 - "POST /predict/image HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8568 - "POST /predict/image HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8568 - "POST /predict/image HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8568 - "POST /predict/image HTTP/1.1" 413 Content Too Large
+INFO:     127.0.0.1:8572 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8570 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8572 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8571 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8574 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8573 - "POST /predict/image HTTP/1.1" 200 OK

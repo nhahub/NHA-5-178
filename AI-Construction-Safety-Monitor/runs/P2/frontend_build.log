@@ -1,0 +1,15 @@
+
+> safety-monitor-dashboard@0.1.0 build
+> vite build
+
+[36mvite v8.4.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 24 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.58 kB │ gzip:  0.36 kB
+dist/assets/index-6OY2yA4U.css   19.91 kB │ gzip:  4.97 kB
+dist/assets/index-cVdgpJts.js   255.16 kB │ gzip: 78.42 kB
+
+[32m✓ built in 114ms[39m
+EXIT 0

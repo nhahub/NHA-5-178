@@ -1,0 +1,38 @@
+{
+ "method": "A",
+ "split": "test",
+ "images": 343,
+ "torch_threads": 7,
+ "device": "cpu",
+ "cuda_available": false,
+ "ms_per_image_mean": 49.7,
+ "ms_per_image_median": 47.0,
+ "ms_per_image_p95": 69.1,
+ "ms_per_worker": 10.8,
+ "workers": 1575,
+ "ms_by_worker_count": {
+  "0": {
+   "images": 11,
+   "ms_mean": 56.8
+  },
+  "1": {
+   "images": 58,
+   "ms_mean": 53.1
+  },
+  "2-3": {
+   "images": 108,
+   "ms_mean": 49.0
+  },
+  "4-7": {
+   "images": 100,
+   "ms_mean": 47.7
+  },
+  "8+": {
+   "images": 66,
+   "ms_mean": 49.7
+  }
+ },
+ "cpu_utilisation_cores": 5.76,
+ "peak_working_set_mib_after_warmup": 452.4,
+ "peak_working_set_mib_end": 637.0
+}

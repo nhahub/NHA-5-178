@@ -1,0 +1,159 @@
+{
+ "split": "test",
+ "B": "C10",
+ "counts": {
+  "gt_found_by_both": 606,
+  "gt_missed_by_both": 107,
+  "B_fp_only_B": 564,
+  "B_only_fp_touching_crop_edge": 209,
+  "B_fp_total": 1056,
+  "B_associated": 1539,
+  "gt_found_only_by_B": 88,
+  "gt_found_only_by_A": 83,
+  "gt_found_only_by_A_outside_every_person": 19,
+  "B_fp_shared_with_A": 492,
+  "B_only_fp_outside_owner_region": 130,
+  "A_fp": 657,
+  "B_associated_to_other_worker_than_crop_owner": 139,
+  "gt_found_only_by_A_inside_a_person": 64,
+  "both_box_iou_A_vs_B_mean": 0.8992
+ },
+ "localisation_iou_with_gt_when_both_find_it": {
+  "A": 0.8553,
+  "C10": 0.8507
+ },
+ "worker_groups": {
+  "border": {
+   "A": {
+    "items": 168,
+    "correct": 102,
+    "wrong": 0,
+    "unknown": 66,
+    "correct_rate": 0.6071,
+    "wrong_rate": 0.0
+   },
+   "C10": {
+    "items": 168,
+    "correct": 92,
+    "wrong": 0,
+    "unknown": 76,
+    "correct_rate": 0.5476,
+    "wrong_rate": 0.0
+   }
+  },
+  "overlapping": {
+   "A": {
+    "items": 206,
+    "correct": 99,
+    "wrong": 1,
+    "unknown": 106,
+    "correct_rate": 0.4806,
+    "wrong_rate": 0.0049
+   },
+   "C10": {
+    "items": 206,
+    "correct": 92,
+    "wrong": 2,
+    "unknown": 112,
+    "correct_rate": 0.4466,
+    "wrong_rate": 0.0097
+   }
+  },
+  "isolated_inside": {
+   "A": {
+    "items": 410,
+    "correct": 220,
+    "wrong": 2,
+    "unknown": 188,
+    "correct_rate": 0.5366,
+    "wrong_rate": 0.0049
+   },
+   "C10": {
+    "items": 410,
+    "correct": 266,
+    "wrong": 2,
+    "unknown": 142,
+    "correct_rate": 0.6488,
+    "wrong_rate": 0.0049
+   }
+  }
+ },
+ "classes": {
+  "B_only_tp": {
+   "NoHelmet": 24,
+   "Helmet": 26,
+   "Vest": 12,
+   "NoVest": 26
+  },
+  "B_only_fp": {
+   "Helmet": 114,
+   "NoVest": 235,
+   "NoHelmet": 152,
+   "Vest": 63
+  },
+  "A_only_tp": {
+   "NoHelmet": 8,
+   "Helmet": 46,
+   "Vest": 24,
+   "NoVest": 5
+  },
+  "cross_worker": {
+   "NoHelmet": 46,
+   "Helmet": 37,
+   "Vest": 18,
+   "NoVest": 38
+  }
+ },
+ "example_files": [
+  {
+   "file": "01_B_only_tp_IMG_7278_jpg.rf.cfb9.png",
+   "kind": "B_only_tp",
+   "image": "IMG_7278_jpg.rf.cfb9992140a6adb6f8e3da9dcaf7fd56.jpg"
+  },
+  {
+   "file": "02_B_only_tp_00147_jpg.rf.baccf88.png",
+   "kind": "B_only_tp",
+   "image": "00147_jpg.rf.baccf88847d7f04658acbe39b64053f2.jpg"
+  },
+  {
+   "file": "03_B_only_tp_1027202402_jpg.rf.60.png",
+   "kind": "B_only_tp",
+   "image": "1027202402_jpg.rf.6009472e73ba10934318f19ce37c6b4f.jpg"
+  },
+  {
+   "file": "04_B_only_fp_00611_jpg.rf.c44fa34.png",
+   "kind": "B_only_fp",
+   "image": "00611_jpg.rf.c44fa3430b386c4598d9e43d368f98ae.jpg"
+  },
+  {
+   "file": "05_B_only_fp_00013_jpg.rf.c0f9cd5.png",
+   "kind": "B_only_fp",
+   "image": "00013_jpg.rf.c0f9cd5c76b760b44e21943acb371859.jpg"
+  },
+  {
+   "file": "06_B_only_fp_00826_jpg.rf.1f74f54.png",
+   "kind": "B_only_fp",
+   "image": "00826_jpg.rf.1f74f546b43bdf4fa9ee83d0125cea9d.jpg"
+  },
+  {
+   "file": "07_A_only_tp_helmet_jacket_00136_.png",
+   "kind": "A_only_tp",
+   "image": "helmet_jacket_00136_jpg.rf.9460e5cf965e07ce5d6a54027112ade6.jpg"
+  },
+  {
+   "file": "08_A_only_tp_03121_jpg.rf.492cf7c.png",
+   "kind": "A_only_tp",
+   "image": "03121_jpg.rf.492cf7c303ae82f525126c1cf550ffe6.jpg"
+  },
+  {
+   "file": "09_cross_worker_00981_jpg.rf.a81c38a.png",
+   "kind": "cross_worker",
+   "image": "00981_jpg.rf.a81c38ab5923b23e8579928c3644537c.jpg"
+  },
+  {
+   "file": "10_cross_worker_00288_jpg.rf.54b19c6.png",
+   "kind": "cross_worker",
+   "image": "00288_jpg.rf.54b19c6b2769430e23727d571cc3ad04.jpg"
+  }
+ ]
+}
