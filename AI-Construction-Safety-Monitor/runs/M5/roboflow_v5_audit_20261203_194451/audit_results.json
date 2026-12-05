@@ -1,0 +1,1860 @@
+{
+ "archive": "dataset/roboflow_ppe_v5/PPE.v5i.yolov8.zip",
+ "data_yaml": {
+  "train": "../train/images",
+  "val": "../valid/images",
+  "test": "../test/images",
+  "nc": 5,
+  "names": [
+   "helmet",
+   "no helmet",
+   "no vest",
+   "person",
+   "vest"
+  ],
+  "roboflow": {
+   "workspace": "yolo-lcvp8",
+   "project": "ppe-i5d8n",
+   "version": 5,
+   "license": "CC BY 4.0",
+   "url": "https://universe.roboflow.com/yolo-lcvp8/ppe-i5d8n/dataset/5"
+  }
+ },
+ "names": {
+  "0": "helmet",
+  "1": "no helmet",
+  "2": "no vest",
+  "3": "person",
+  "4": "vest"
+ },
+ "names_v9": {
+  "0": "helmet",
+  "1": "no helmet",
+  "2": "no-vest",
+  "3": "person",
+  "4": "vest"
+ },
+ "seconds": 320.7,
+ "problems_counts": {
+  "contradictory_overlap_iou_gt_0.6": 3,
+  "duplicate_box_same_class_iou_gt_0.9": 1,
+  "tiny_box_lt_3px": 874
+ },
+ "problems_examples": {
+  "contradictory_overlap_iou_gt_0.6": [
+   "train/002109_jpg.rf.bd5257bd15bbe560729c6ac27cbfa28a: [0, 1]",
+   "train/002686_jpg.rf.b13ad2ad386b0cda859c31c883235ebe: [0, 1]",
+   "train/003385_jpg.rf.2842c4087db58fd2c9268331c393d1a1: [0, 1]"
+  ],
+  "duplicate_box_same_class_iou_gt_0.9": [
+   "train/002433_jpg.rf.4d8e9631cd0535b7e4828dfa1db7fdb0"
+  ],
+  "tiny_box_lt_3px": [
+   "train/DJI_0018_101_jpg.rf.7bc70252b4cd2361608f23089b0ea8cb.txt:4",
+   "train/DSC_3612_JPG.rf.123f64f848cf21d66f9d47195548cb97.txt:1",
+   "train/crowd1_00013_jpg.rf.032c12adc41f4fe9c6a4e28b76e0938a.txt:16",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:24",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:25",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:28",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:33",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:35",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:39",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:62",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:71",
+   "train/crowd2_00003_jpg.rf.4e41e104a9e4135e3c8d56b8c38b9bbd.txt:95",
+   "train/crowd2_00004_jpg.rf.c332f313f3106aeac84ff375c52ec21e.txt:47",
+   "train/crowd2_00004_jpg.rf.c332f313f3106aeac84ff375c52ec21e.txt:62",
+   "train/crowd2_00004_jpg.rf.c332f313f3106aeac84ff375c52ec21e.txt:103",
+   "train/crowd2_00005_jpg.rf.b23cdb362c4faa7500e4bd2870ee6767.txt:40",
+   "train/crowd2_00005_jpg.rf.b23cdb362c4faa7500e4bd2870ee6767.txt:46",
+   "train/crowd2_00005_jpg.rf.b23cdb362c4faa7500e4bd2870ee6767.txt:68",
+   "train/crowd2_00005_jpg.rf.b23cdb362c4faa7500e4bd2870ee6767.txt:99",
+   "train/crowd2_00006_jpg.rf.89fc83917a96e62b3575aa119d7d0dc3.txt:63",
+   "train/crowd2_00006_jpg.rf.89fc83917a96e62b3575aa119d7d0dc3.txt:78",
+   "train/crowd2_00007_jpg.rf.257da5270a9d9ae99f8ffca4f82e829c.txt:30",
+   "train/crowd2_00007_jpg.rf.257da5270a9d9ae99f8ffca4f82e829c.txt:57",
+   "train/crowd2_00007_jpg.rf.257da5270a9d9ae99f8ffca4f82e829c.txt:59",
+   "train/crowd2_00007_jpg.rf.257da5270a9d9ae99f8ffca4f82e829c.txt:73"
+  ]
+ },
+ "problems_counts_v9_recomputed": {
+  "tiny_box_lt_3px": 1,
+  "contradictory_overlap_iou_gt_0.6": 3,
+  "duplicate_box_same_class_iou_gt_0.9": 7
+ },
+ "label_row_field_counts": {
+  "5": 75965
+ },
+ "split_stats": {
+  "train": {
+   "images": 7024,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 13364,
+    "no vest": 473,
+    "person": 33016,
+    "vest": 1450,
+    "no helmet": 4452
+   },
+   "label_rows": 52755,
+   "images_containing_class": {
+    "person": 2039,
+    "helmet": 4351,
+    "no vest": 154,
+    "vest": 651,
+    "no helmet": 896
+   },
+   "boxes_per_image_mean": 7.51,
+   "boxes_per_image_max": 131,
+   "top_image_sizes": {
+    "640x640": 7024
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 138,
+    "+torso+person": 8,
+    "head+person": 296,
+    "head": 4331,
+    "head+torso": 3,
+    "+torso": 651,
+    "+person": 1597
+   }
+  },
+  "valid": {
+   "images": 1645,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 1714,
+    "person": 11977,
+    "no helmet": 581,
+    "vest": 867,
+    "no vest": 210
+   },
+   "label_rows": 15349,
+   "images_containing_class": {
+    "vest": 409,
+    "helmet": 552,
+    "no helmet": 133,
+    "person": 758,
+    "no vest": 65
+   },
+   "boxes_per_image_mean": 9.33,
+   "boxes_per_image_max": 125,
+   "top_image_sizes": {
+    "640x640": 1645
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 89,
+    "head+person": 21,
+    "head": 510,
+    "+torso+person": 3,
+    "+torso": 376,
+    "head+torso": 1,
+    "+person": 645
+   }
+  },
+  "test": {
+   "images": 1004,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "vest": 365,
+    "no helmet": 466,
+    "person": 5499,
+    "helmet": 1401,
+    "no vest": 130
+   },
+   "label_rows": 7861,
+   "images_containing_class": {
+    "vest": 155,
+    "no helmet": 100,
+    "person": 391,
+    "helmet": 441,
+    "no vest": 56
+   },
+   "boxes_per_image_mean": 7.83,
+   "boxes_per_image_max": 134,
+   "top_image_sizes": {
+    "640x640": 1004
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 34,
+    "head+torso": 11,
+    "head+person": 13,
+    "head": 438,
+    "+torso": 164,
+    "+person": 344
+   }
+  },
+  "ALL": {
+   "images": 9673,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 16479,
+    "no vest": 813,
+    "person": 50492,
+    "vest": 2682,
+    "no helmet": 5499
+   },
+   "label_rows": 75965,
+   "images_containing_class": {
+    "person": 3188,
+    "helmet": 5344,
+    "no vest": 275,
+    "vest": 1215,
+    "no helmet": 1129
+   },
+   "boxes_per_image_mean": 7.85,
+   "boxes_per_image_max": 134,
+   "top_image_sizes": {
+    "640x640": 9673
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 261,
+    "+torso+person": 11,
+    "head+person": 330,
+    "head": 5279,
+    "head+torso": 15,
+    "+torso": 1191,
+    "+person": 2586
+   }
+  }
+ },
+ "split_stats_v9_recomputed": {
+  "train": {
+   "images": 4570,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 11653,
+    "no-vest": 2572,
+    "person": 1634,
+    "no helmet": 1457,
+    "vest": 1864
+   },
+   "label_rows": 19180,
+   "images_containing_class": {
+    "helmet": 3764,
+    "person": 501,
+    "no-vest": 613,
+    "vest": 844,
+    "no helmet": 441
+   },
+   "boxes_per_image_mean": 4.2,
+   "boxes_per_image_max": 43,
+   "top_image_sizes": {
+    "640x640": 4570
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 264,
+    "+torso+person": 8,
+    "head+person": 229,
+    "head": 2894,
+    "head+torso": 386,
+    "+torso": 789
+   }
+  },
+  "valid": {
+   "images": 1036,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 2588,
+    "no-vest": 504,
+    "person": 317,
+    "vest": 440,
+    "no helmet": 317
+   },
+   "label_rows": 4166,
+   "images_containing_class": {
+    "helmet": 857,
+    "person": 102,
+    "no-vest": 120,
+    "vest": 186,
+    "no helmet": 88
+   },
+   "boxes_per_image_mean": 4.02,
+   "boxes_per_image_max": 34,
+   "top_image_sizes": {
+    "640x640": 1036
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 48,
+    "+torso+person": 1,
+    "head+person": 53,
+    "head": 678,
+    "+torso": 178,
+    "head+torso": 78
+   }
+  },
+  "test": {
+   "images": 885,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 2252,
+    "no-vest": 434,
+    "person": 301,
+    "no helmet": 213,
+    "vest": 352
+   },
+   "label_rows": 3552,
+   "images_containing_class": {
+    "helmet": 722,
+    "person": 98,
+    "no-vest": 111,
+    "no helmet": 71,
+    "vest": 169
+   },
+   "boxes_per_image_mean": 4.01,
+   "boxes_per_image_max": 35,
+   "top_image_sizes": {
+    "640x640": 885
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 58,
+    "head+person": 37,
+    "+torso+person": 3,
+    "head": 568,
+    "+torso": 157,
+    "head+torso": 62
+   }
+  },
+  "ALL": {
+   "images": 6491,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "helmet": 16493,
+    "no-vest": 3510,
+    "person": 2252,
+    "no helmet": 1987,
+    "vest": 2656
+   },
+   "label_rows": 26898,
+   "images_containing_class": {
+    "helmet": 5343,
+    "person": 701,
+    "no-vest": 844,
+    "vest": 1199,
+    "no helmet": 600
+   },
+   "boxes_per_image_mean": 4.14,
+   "boxes_per_image_max": 43,
+   "top_image_sizes": {
+    "640x640": 6491
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 370,
+    "+torso+person": 12,
+    "head+person": 319,
+    "head": 4140,
+    "head+torso": 526,
+    "+torso": 1124
+   }
+  }
+ },
+ "box_geometry": {
+  "helmet": {
+   "n": 16479,
+   "h_over_w_median": 1.71,
+   "h_over_w_iqr": [
+    1.49,
+    1.93
+   ],
+   "area_pct_median": 0.831,
+   "small_lt_1pct": 9146,
+   "long_side_px_p5_median": [
+    33.0,
+    77.0
+   ]
+  },
+  "no helmet": {
+   "n": 5499,
+   "h_over_w_median": 1.77,
+   "h_over_w_iqr": [
+    1.57,
+    1.97
+   ],
+   "area_pct_median": 0.606,
+   "small_lt_1pct": 3915,
+   "long_side_px_p5_median": [
+    34.0,
+    67.0
+   ]
+  },
+  "no vest": {
+   "n": 813,
+   "h_over_w_median": 1.6,
+   "h_over_w_iqr": [
+    1.2,
+    2.02
+   ],
+   "area_pct_median": 1.912,
+   "small_lt_1pct": 266,
+   "long_side_px_p5_median": [
+    40.4,
+    116.2
+   ]
+  },
+  "person": {
+   "n": 50492,
+   "h_over_w_median": 3.67,
+   "h_over_w_iqr": [
+    2.71,
+    4.67
+   ],
+   "area_pct_median": 0.116,
+   "small_lt_1pct": 41720,
+   "long_side_px_p5_median": [
+    13.0,
+    42.0
+   ]
+  },
+  "vest": {
+   "n": 2682,
+   "h_over_w_median": 1.7,
+   "h_over_w_iqr": [
+    1.19,
+    2.33
+   ],
+   "area_pct_median": 5.067,
+   "small_lt_1pct": 402,
+   "long_side_px_p5_median": [
+    53.1,
+    194.0
+   ]
+  }
+ },
+ "box_geometry_v9_recomputed": {
+  "helmet": {
+   "n": 16493,
+   "h_over_w_median": 1.71,
+   "h_over_w_iqr": [
+    1.49,
+    1.93
+   ],
+   "area_pct_median": 0.831,
+   "small_lt_1pct": 9157,
+   "long_side_px_p5_median": [
+    33.0,
+    77.0
+   ]
+  },
+  "no helmet": {
+   "n": 1987,
+   "h_over_w_median": 1.75,
+   "h_over_w_iqr": [
+    1.53,
+    1.96
+   ],
+   "area_pct_median": 0.569,
+   "small_lt_1pct": 1445,
+   "long_side_px_p5_median": [
+    33.0,
+    64.0
+   ]
+  },
+  "no-vest": {
+   "n": 3510,
+   "h_over_w_median": 1.85,
+   "h_over_w_iqr": [
+    1.52,
+    2.23
+   ],
+   "area_pct_median": 2.199,
+   "small_lt_1pct": 838,
+   "long_side_px_p5_median": [
+    50.1,
+    129.9
+   ]
+  },
+  "person": {
+   "n": 2252,
+   "h_over_w_median": 3.08,
+   "h_over_w_iqr": [
+    2.08,
+    4.28
+   ],
+   "area_pct_median": 7.091,
+   "small_lt_1pct": 162,
+   "long_side_px_p5_median": [
+    93.3,
+    314.0
+   ]
+  },
+  "vest": {
+   "n": 2656,
+   "h_over_w_median": 1.71,
+   "h_over_w_iqr": [
+    1.2,
+    2.34
+   ],
+   "area_pct_median": 5.067,
+   "small_lt_1pct": 393,
+   "long_side_px_p5_median": [
+    54.0,
+    194.0
+   ]
+  }
+ },
+ "image_quality": {
+  "lapvar": {
+   "p5": 63.559,
+   "median": 361.9,
+   "p95": 1779.134
+  },
+  "bright": {
+   "p5": 16.649,
+   "median": 122.998,
+   "p95": 175.373
+  },
+  "contrast": {
+   "p5": 19.787,
+   "median": 57.661,
+   "p95": 81.42
+  },
+  "black_frac": {
+   "p5": 0.0,
+   "median": 0.002,
+   "p95": 0.509
+  },
+  "bytes": {
+   "p5": 26312.8,
+   "median": 56841.0,
+   "p95": 87047.4
+  },
+  "blurry_lapvar_lt_50": 332,
+  "dark_mean_lt_50": 1236,
+  "overexposed_mean_gt_200": 113,
+  "grayscale": 15,
+  "black_area_gt_10pct": 1448
+ },
+ "image_quality_v9": {
+  "lapvar": {
+   "p5": 106.994,
+   "median": 388.154,
+   "p95": 1326.948
+  },
+  "bright": {
+   "p5": 68.585,
+   "median": 125.864,
+   "p95": 180.376
+  },
+  "contrast": {
+   "p5": 40.794,
+   "median": 62.335,
+   "p95": 82.567
+  },
+  "black_frac": {
+   "p5": 0.0,
+   "median": 0.002,
+   "p95": 0.102
+  },
+  "bytes": {
+   "p5": 35812.5,
+   "median": 58615.0,
+   "p95": 87908.5
+  },
+  "blurry_lapvar_lt_50": 52,
+  "dark_mean_lt_50": 109,
+  "overexposed_mean_gt_200": 102,
+  "grayscale": 13,
+  "black_area_gt_10pct": 335
+ },
+ "person_heuristics": {
+  "person_boxes": 50492,
+  "images_with_person": 3188,
+  "images_with_ppe_labels_but_no_person": 6485,
+  "person_without_head_label": 48651,
+  "person_without_torso_label": 49704,
+  "head_label_outside_any_person": 81,
+  "torso_label_outside_any_person": 18,
+  "person_without_head_label_person_ge_1pct": 7024,
+  "person_without_torso_label_person_ge_1pct": 8030,
+  "head_box_width_over_person_width_median": 0.48
+ },
+ "person_heuristics_v9_recomputed": {
+  "person_boxes": 2252,
+  "images_with_person": 701,
+  "images_with_ppe_labels_but_no_person": 5790,
+  "person_without_head_label": 201,
+  "person_without_torso_label": 1122,
+  "head_label_outside_any_person": 98,
+  "torso_label_outside_any_person": 22,
+  "person_without_head_label_person_ge_1pct": 127,
+  "person_without_torso_label_person_ge_1pct": 1005,
+  "head_box_width_over_person_width_median": 0.479
+ },
+ "duplicates": {
+  "exact_sha_groups": 6,
+  "exact_sha_cross_split_groups": 5,
+  "exact_examples": [
+   [
+    "train/00004_jpg.rf.40d21ea1bb30de180ba37207aa79a296.jpg",
+    "valid/00004_jpg.rf.8bda2e0813bc3154c2942cedc908645a.jpg"
+   ],
+   [
+    "train/00060_jpg.rf.962dfd28d1f4f10ec0bcdb02242db161.jpg",
+    "train/00060_jpg.rf.b39d53b51b44aa6b0e8361dfb5264f5d.jpg"
+   ],
+   [
+    "train/image_226_jpg.rf.0c67d8b8b486a33e3f7c0c93629a4335.jpg",
+    "valid/image_226_jpg.rf.45c66c26727fcf8735c239832fadd2bf.jpg"
+   ],
+   [
+    "train/image_300_jpg.rf.fd0475dc20e12c507aac2e260ffd654e.jpg",
+    "valid/image_300_jpg.rf.a76c18a441bc878b0f4b0ec8f50c7202.jpg"
+   ],
+   [
+    "train/ppe_0941_jpg.rf.86e5c2e44f1c2be92902a3ff542560dc.jpg",
+    "valid/ppe_0941_jpg.rf.212c41e8a720b1a045d2956493b4e0d0.jpg"
+   ],
+   [
+    "train/r336_jpg.rf.58ed67ecab82b4897d25c53812309af4.jpg",
+    "valid/r336_jpg.rf.c648fb0d03a99f11aab4a85b46787301.jpg"
+   ]
+  ],
+  "roboflow_source_stems_in_multiple_splits": 413,
+  "source_stem_examples": {
+   "00004": [
+    "train",
+    "valid"
+   ],
+   "00011": [
+    "train",
+    "valid"
+   ],
+   "00014": [
+    "train",
+    "valid"
+   ],
+   "00016": [
+    "train",
+    "valid"
+   ],
+   "00020": [
+    "test",
+    "train",
+    "valid"
+   ],
+   "00022": [
+    "train",
+    "valid"
+   ],
+   "00027": [
+    "train",
+    "valid"
+   ],
+   "00035": [
+    "train",
+    "valid"
+   ],
+   "00041": [
+    "train",
+    "valid"
+   ],
+   "00048": [
+    "train",
+    "valid"
+   ],
+   "00052": [
+    "test",
+    "train"
+   ],
+   "00059": [
+    "test",
+    "train",
+    "valid"
+   ],
+   "00085": [
+    "train",
+    "valid"
+   ],
+   "00087": [
+    "test",
+    "train"
+   ],
+   "00090": [
+    "train",
+    "valid"
+   ],
+   "00091": [
+    "train",
+    "valid"
+   ],
+   "00095": [
+    "train",
+    "valid"
+   ],
+   "00096": [
+    "test",
+    "train",
+    "valid"
+   ],
+   "00097": [
+    "train",
+    "valid"
+   ],
+   "00098": [
+    "train",
+    "valid"
+   ]
+  },
+  "source_stems_with_multiple_images": 434,
+  "near_dup_pairs_phash8_dhash12": 20168,
+  "near_dup_pairs_strict_phash4_dhash6": 6759,
+  "near_dup_groups": 388,
+  "near_dup_groups_cross_split": 273,
+  "leakage_counts": {
+   "valid_images_with_near_dup_in_train": 470,
+   "test_images_with_near_dup_in_train": 184,
+   "test_images_with_near_dup_in_valid": 152
+  },
+  "images_in_near_dup_groups": 1884,
+  "redundant_images_beyond_first_in_group": 1496,
+  "video_frame_images": 181,
+  "video_frames_by_split": {
+   "train": 121,
+   "valid": 43,
+   "test": 17
+  },
+  "video_clips": 3,
+  "video_clips_spanning_splits": 3,
+  "cross_split_group_examples": [
+   [
+    "train/00004_jpg.rf.40d21ea1bb30de180ba37207aa79a296.jpg",
+    "valid/00004_jpg.rf.8bda2e0813bc3154c2942cedc908645a.jpg"
+   ],
+   [
+    "train/00011_jpg.rf.a3c9f27d9dd3c90c7b0cc8ac51a31f60.jpg",
+    "valid/00011_jpg.rf.1f3f335bca2a0abb60dbc7eb1dc162a0.jpg"
+   ],
+   [
+    "train/00014_jpg.rf.b7ac202b1db900e8c7fd301e5d9f8d0b.jpg",
+    "valid/00014_jpg.rf.3e6fd6ef630cc80a54ff75f93c79a141.jpg"
+   ],
+   [
+    "train/00016_jpg.rf.383a3fb2964a75b0bd4ad0f28c95fb18.jpg",
+    "valid/00016_jpg.rf.71ce8ed9810924d5e8c446d6c961f220.jpg"
+   ],
+   [
+    "train/00020_jpg.rf.814bcbaccc5b8fbfdb7c8b676b1edbfb.jpg",
+    "valid/00020_jpg.rf.b2e3b8839cd9b8cd9e759384c321c6d1.jpg",
+    "test/00020_jpg.rf.d9306de27176be581fc88e4288f8e95a.jpg"
+   ],
+   [
+    "train/00022_jpg.rf.f860d93d2200813d3819c2a41ec7740c.jpg",
+    "valid/00022_jpg.rf.c4e67892e1c56833584c562c2ea9f8bb.jpg"
+   ],
+   [
+    "train/000318_jpg.rf.37c98497a2d576ad5186965f7999147d.jpg",
+    "test/006795_jpg.rf.56ec6d645ef43c168216c9aa09e32268.jpg"
+   ],
+   [
+    "train/000342_jpg.rf.c3fb082ef94686054e63bb4285e280cf.jpg",
+    "test/007055_jpg.rf.9301edd3ea7a718d44cc46b394223763.jpg"
+   ],
+   [
+    "train/00035_jpg.rf.1c42358cf4a1b1ed3122f777ff2da15a.jpg",
+    "valid/00035_jpg.rf.80e47bd56fe636823fc881a63e8770bc.jpg"
+   ],
+   [
+    "train/000372_jpg.rf.62cc73c38c00380de39ae99aed6f1dcc.jpg",
+    "valid/000217_jpg.rf.6ac103f416ae2e62584c414ba6cd4809.jpg"
+   ],
+   [
+    "train/00041_jpg.rf.cc7294e8282026b1ff54df5210606657.jpg",
+    "valid/00041_jpg.rf.f09ddd1d87ba91e52b0f593bca6ea7ee.jpg"
+   ],
+   [
+    "train/000462_jpg.rf.049c973213f47f49b898a68d0da03204.jpg",
+    "valid/003342_jpg.rf.cc546a2262e7cc0e1d68c0c5d2ddc923.jpg"
+   ],
+   [
+    "train/000475_jpg.rf.4b75f96799892c6ad710ea830c11f97f.jpg",
+    "test/006994_jpg.rf.c93f0fbd52f04cc64ad81f6ed2fa12ae.jpg"
+   ],
+   [
+    "train/00048_jpg.rf.c6c4c7c8e4a3266670562ac22d4e0b2e.jpg",
+    "valid/00048_jpg.rf.3e31440ff86de75aefa74a2c14de8e1e.jpg"
+   ],
+   [
+    "train/00052_jpg.rf.ef818756095472c8774fc2fa08ec5af5.jpg",
+    "test/00052_jpg.rf.b11cc63361f9444b1d3ad66b63df5713.jpg"
+   ],
+   [
+    "train/00059_jpg.rf.41f5745f1a8bf62d9844ba01c1f83901.jpg",
+    "valid/00059_jpg.rf.aa70db437c7d085462916644f8113161.jpg",
+    "test/00059_jpg.rf.5e3fbcfefbd585db23ef3ad24c37ab8f.jpg"
+   ],
+   [
+    "train/000610_jpg.rf.344986888aa823b2257899bc920133ee.jpg",
+    "test/007021_jpg.rf.44299b0ee222eb2cfad7e67c95e9ae3c.jpg"
+   ],
+   [
+    "train/000629_jpg.rf.0f6bbfe9af52b4007080e3fa47c495d4.jpg",
+    "valid/006202_jpg.rf.4d02413048a1bcb769966a1cb8ad790e.jpg"
+   ],
+   [
+    "train/000782_jpg.rf.64e4bf5cc598f33b1fbb684f24f0b4dd.jpg",
+    "valid/004647_jpg.rf.d94e92eb9996a080fe1fe37421183e8c.jpg"
+   ],
+   [
+    "train/00085_jpg.rf.41cce2eca69604bb02b5d5ae085b3f96.jpg",
+    "valid/00085_jpg.rf.7c0c2d340d83aa8a47a2e12361c18c14.jpg"
+   ],
+   [
+    "train/00087_jpg.rf.a891f7ce39a70a5520570e35297cb0e9.jpg",
+    "test/00087_jpg.rf.94d8fb6ef119b48be2b50f9c16e985f5.jpg"
+   ],
+   [
+    "train/000907_jpg.rf.b0147d285a09fdac9e0bc29143baecfe.jpg",
+    "test/005875_jpg.rf.6beab6fab705cb0416f9875bbdaebc19.jpg"
+   ],
+   [
+    "train/00090_jpg.rf.9f1f28d51b9394121064abf000ef429a.jpg",
+    "valid/00090_jpg.rf.f6c3370097094d08786b59fd517b530b.jpg"
+   ],
+   [
+    "train/00091_jpg.rf.aa6f68278e322177f72a8b57d5628ab4.jpg",
+    "valid/00091_jpg.rf.778c7a59200b545c099d5d3a8c786260.jpg"
+   ],
+   [
+    "train/00096_jpg.rf.70e44da8e73c1a082f1d271d40698dd9.jpg",
+    "valid/00096_jpg.rf.de355f7e2e8a2ee7a24047b283fe7db4.jpg",
+    "test/00096_jpg.rf.cba031f22386174abcd75e3d97a42c2f.jpg"
+   ],
+   [
+    "train/00097_jpg.rf.c794272f3f86262d307b4a477a673787.jpg",
+    "valid/00097_jpg.rf.fd828a3d7fec4f385deb6f5eb9e3a8d0.jpg"
+   ],
+   [
+    "train/00098_jpg.rf.02921205c8cdc96ce0e376453d41bc23.jpg",
+    "valid/00098_jpg.rf.fd89891a7c2b07d211dbfd2d76f98486.jpg"
+   ],
+   [
+    "train/00100_jpg.rf.e62848a2bd533fec22afa095b3c3563b.jpg",
+    "valid/00100_jpg.rf.4c00dfae7724d3f0a94ebffc46604582.jpg"
+   ],
+   [
+    "train/001107_jpg.rf.9975a52d1df9cd9bcece09844cb01aac.jpg",
+    "train/001641_jpg.rf.33a62f735a16db6bbc903407afe6bad0.jpg",
+    "test/006807_jpg.rf.22563e5f8be3749e8b9d1621f4fcc34b.jpg"
+   ],
+   [
+    "train/00113_jpg.rf.c379d7f6dabe0944bfeb2a222299de2d.jpg",
+    "test/00113_jpg.rf.0b37e858abf85c6c059d23afdbc31bd4.jpg"
+   ]
+  ]
+ },
+ "duplicates_v9_recomputed": {
+  "exact_sha_groups": 5,
+  "exact_sha_cross_split_groups": 2,
+  "exact_examples": [
+   [
+    "train/00060_jpg.rf.962dfd28d1f4f10ec0bcdb02242db161.jpg",
+    "train/00060_jpg.rf.b39d53b51b44aa6b0e8361dfb5264f5d.jpg"
+   ],
+   [
+    "train/image_226_jpg.rf.45c66c26727fcf8735c239832fadd2bf.jpg",
+    "test/image_226_jpg.rf.0c67d8b8b486a33e3f7c0c93629a4335.jpg"
+   ],
+   [
+    "train/image_300_jpg.rf.a76c18a441bc878b0f4b0ec8f50c7202.jpg",
+    "train/image_300_jpg.rf.fd0475dc20e12c507aac2e260ffd654e.jpg"
+   ],
+   [
+    "train/ppe_0941_jpg.rf.212c41e8a720b1a045d2956493b4e0d0.jpg",
+    "valid/ppe_0941_jpg.rf.86e5c2e44f1c2be92902a3ff542560dc.jpg"
+   ],
+   [
+    "train/r336_jpg.rf.58ed67ecab82b4897d25c53812309af4.jpg",
+    "train/r336_jpg.rf.c648fb0d03a99f11aab4a85b46787301.jpg"
+   ]
+  ],
+  "roboflow_source_stems_in_multiple_splits": 200,
+  "source_stem_examples": {
+   "00014": [
+    "test",
+    "train"
+   ],
+   "00020": [
+    "test",
+    "train"
+   ],
+   "00035": [
+    "test",
+    "train"
+   ],
+   "00052": [
+    "test",
+    "train"
+   ],
+   "00085": [
+    "train",
+    "valid"
+   ],
+   "00090": [
+    "train",
+    "valid"
+   ],
+   "00091": [
+    "test",
+    "train"
+   ],
+   "00095": [
+    "test",
+    "train"
+   ],
+   "00096": [
+    "test",
+    "train"
+   ],
+   "00097": [
+    "train",
+    "valid"
+   ],
+   "00098": [
+    "train",
+    "valid"
+   ],
+   "00105": [
+    "train",
+    "valid"
+   ],
+   "00125": [
+    "train",
+    "valid"
+   ],
+   "00131": [
+    "test",
+    "train"
+   ],
+   "00137": [
+    "train",
+    "valid"
+   ],
+   "00173": [
+    "train",
+    "valid"
+   ],
+   "00186": [
+    "test",
+    "train"
+   ],
+   "00190": [
+    "test",
+    "train",
+    "valid"
+   ],
+   "00225": [
+    "test",
+    "train"
+   ],
+   "00236": [
+    "test",
+    "train"
+   ]
+  },
+  "source_stems_with_multiple_images": 379,
+  "near_dup_pairs_phash8_dhash12": 4598,
+  "near_dup_pairs_strict_phash4_dhash6": 2189,
+  "near_dup_groups": 338,
+  "near_dup_groups_cross_split": 182,
+  "leakage_counts": {
+   "test_images_with_near_dup_in_train": 132,
+   "valid_images_with_near_dup_in_train": 136,
+   "test_images_with_near_dup_in_valid": 66
+  },
+  "images_in_near_dup_groups": 1035,
+  "redundant_images_beyond_first_in_group": 697,
+  "video_frame_images": 181,
+  "video_frames_by_split": {
+   "train": 135,
+   "valid": 23,
+   "test": 23
+  },
+  "video_clips": 3,
+  "video_clips_spanning_splits": 3,
+  "cross_split_group_examples": [
+   [
+    "train/00014_jpg.rf.3e6fd6ef630cc80a54ff75f93c79a141.jpg",
+    "test/00014_jpg.rf.b7ac202b1db900e8c7fd301e5d9f8d0b.jpg"
+   ],
+   [
+    "train/000202_jpg.rf.39a90d7236319cbe6125ce3b68971a32.jpg",
+    "train/001412_jpg.rf.1d28d43cfd8e70a6fe8f627b7cdd6014.jpg",
+    "valid/003190_jpg.rf.e8515d695f421539e6ff393a3429633c.jpg"
+   ],
+   [
+    "train/00020_jpg.rf.814bcbaccc5b8fbfdb7c8b676b1edbfb.jpg",
+    "test/00020_jpg.rf.d9306de27176be581fc88e4288f8e95a.jpg"
+   ],
+   [
+    "train/000217_jpg.rf.0db0c8647f63c5b45b1c5631c6813daa.jpg",
+    "valid/000372_jpg.rf.8cdb4d82f2267db538148fa28a23d586.jpg"
+   ],
+   [
+    "train/000314_jpg.rf.a5287c5f6b200e576c61bcd225c3cc24.jpg",
+    "valid/005552_jpg.rf.445ff3a255589d9686a889bc8f35b34d.jpg"
+   ],
+   [
+    "train/00035_jpg.rf.80e47bd56fe636823fc881a63e8770bc.jpg",
+    "test/00035_jpg.rf.56a09cea5b430bde9cbae3a5efcfc360.jpg"
+   ],
+   [
+    "train/000397_jpg.rf.3451686bd776cac8b0f55068b4648be2.jpg",
+    "valid/002637_jpg.rf.8cd4919b07fd073ba39bb69ceb5f3f6d.jpg",
+    "test/003433_jpg.rf.662b0240aea6a3ae89e2b621108f0f69.jpg"
+   ],
+   [
+    "train/000477_jpg.rf.0eb6b09b84ee8a10c0ee3b0e39b71532.jpg",
+    "test/002937_jpg.rf.89b954b2e386f737f9ea8666bcc67402.jpg"
+   ],
+   [
+    "train/00052_jpg.rf.b11cc63361f9444b1d3ad66b63df5713.jpg",
+    "test/00052_jpg.rf.ef818756095472c8774fc2fa08ec5af5.jpg"
+   ],
+   [
+    "train/000610_jpg.rf.344986888aa823b2257899bc920133ee.jpg",
+    "test/007021_jpg.rf.44299b0ee222eb2cfad7e67c95e9ae3c.jpg"
+   ],
+   [
+    "train/000629_jpg.rf.0f6bbfe9af52b4007080e3fa47c495d4.jpg",
+    "test/006202_jpg.rf.b259751ef446983681c2bad5b77bd31f.jpg"
+   ],
+   [
+    "train/000641_jpg.rf.dc243bd86d65e24194cc49689b134394.jpg",
+    "valid/000364_jpg.rf.06fd2c45ea71967a80d268f899d258e7.jpg"
+   ],
+   [
+    "train/000782_jpg.rf.64e4bf5cc598f33b1fbb684f24f0b4dd.jpg",
+    "valid/004647_jpg.rf.d94e92eb9996a080fe1fe37421183e8c.jpg"
+   ],
+   [
+    "train/000807_jpg.rf.083cc6e739545d0978960e6b1375f4e0.jpg",
+    "test/003084_jpg.rf.a6bcb6c4b6bf97f5b4751c1d92aa6b01.jpg"
+   ],
+   [
+    "train/000833_jpg.rf.c0096b849e783eec83c1a6d0591a84a2.jpg",
+    "test/004542_jpg.rf.10ff2bd51d67837d447d384aa55fa760.jpg"
+   ],
+   [
+    "train/00085_jpg.rf.41cce2eca69604bb02b5d5ae085b3f96.jpg",
+    "valid/00085_jpg.rf.7c0c2d340d83aa8a47a2e12361c18c14.jpg"
+   ],
+   [
+    "train/00090_jpg.rf.9f1f28d51b9394121064abf000ef429a.jpg",
+    "valid/00090_jpg.rf.f6c3370097094d08786b59fd517b530b.jpg"
+   ],
+   [
+    "train/00091_jpg.rf.778c7a59200b545c099d5d3a8c786260.jpg",
+    "test/00091_jpg.rf.aa6f68278e322177f72a8b57d5628ab4.jpg"
+   ],
+   [
+    "train/000960_jpg.rf.dbabe34f198cae29f3778fefef1f9287.jpg",
+    "valid/005139_jpg.rf.6b32193f2aa12b65534fe44f117951e5.jpg"
+   ],
+   [
+    "train/00096_jpg.rf.70e44da8e73c1a082f1d271d40698dd9.jpg",
+    "train/00096_jpg.rf.cba031f22386174abcd75e3d97a42c2f.jpg",
+    "test/00096_jpg.rf.de355f7e2e8a2ee7a24047b283fe7db4.jpg"
+   ],
+   [
+    "train/00097_jpg.rf.fd828a3d7fec4f385deb6f5eb9e3a8d0.jpg",
+    "valid/00097_jpg.rf.c794272f3f86262d307b4a477a673787.jpg"
+   ],
+   [
+    "train/00098_jpg.rf.02921205c8cdc96ce0e376453d41bc23.jpg",
+    "valid/00098_jpg.rf.fd89891a7c2b07d211dbfd2d76f98486.jpg"
+   ],
+   [
+    "train/001106_jpg.rf.0ff75eb57f8faa78f1c94b956040a7d8.jpg",
+    "valid/002996_jpg.rf.76fcba77fd64e4d3f94021cbcc0d8701.jpg"
+   ],
+   [
+    "train/001170_jpg.rf.0717113f0c5bc54a05c2f1d0bde92117.jpg",
+    "test/000407_jpg.rf.c9217b17c6162e17bcec066d9152ae36.jpg"
+   ],
+   [
+    "train/001272_jpg.rf.12fd9bb2efde57ce6309984845977a3c.jpg",
+    "test/001045_jpg.rf.04a4dedf8157cf6faa93db2c55001b35.jpg"
+   ],
+   [
+    "train/00131_jpg.rf.f20e4f2887f6bacdeaa10e7aebcd5676.jpg",
+    "train/00131_jpg.rf.fb49ff48c42f887fbaeaf48ac0959a0c.jpg",
+    "test/00131_jpg.rf.1c309b68a2bdfad568fe151061e10a1e.jpg"
+   ],
+   [
+    "train/00137_jpg.rf.2c79522e0f9a687771a4f5e63296cc32.jpg",
+    "valid/00137_jpg.rf.f282910628509f1132907835b3830928.jpg"
+   ],
+   [
+    "train/001383_jpg.rf.02c1e3db0c08019ace30416aef8b78cf.jpg",
+    "valid/000105_jpg.rf.2ad94b13860b0d6f9e1e658f770da2d4.jpg"
+   ],
+   [
+    "train/001402_jpg.rf.ee7f3dbcf34293c9e9a312148d28bbca.jpg",
+    "valid/005194_jpg.rf.ed1f3ff5d62b0a70651b63e44e84b96d.jpg"
+   ],
+   [
+    "train/001475_jpg.rf.0c2a233cbb6cf4f2688e48f331d45d95.jpg",
+    "valid/003996_jpg.rf.8b52812e393202c6c3d3199ce1a03efa.jpg"
+   ]
+  ]
+ },
+ "overlap_with_current_project_dataset": {
+  "exact_sha_matches": 0,
+  "exact_examples": [],
+  "near_dup_pairs": 116,
+  "near_dup_by_split_pair": {
+   "v5_train->old_train": 71,
+   "v5_train->old_valid": 7,
+   "v5_train->old_test": 12,
+   "v5_valid->old_train": 13,
+   "v5_valid->old_test": 6,
+   "v5_test->old_train": 3,
+   "v5_test->old_valid": 4
+  },
+  "v5_images_with_near_dup_in_old": 112,
+  "old_test_images_matched": 18,
+  "old_valid_images_matched": 10,
+  "near_dup_examples": [
+   [
+    "train",
+    "000174_jpg.rf.8667c1aa4b77ce08b8c74e4a8df9f95f.jpg",
+    "train",
+    "00492_jpg.rf.ebbb304f0fdcb70a24e6db789e5b116f.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000191_jpg.rf.2c5c986bb224c693fe165da1c1bcd7a9.jpg",
+    "train",
+    "00519_jpg.rf.2f16e5c2f7e57b32a3c78d09078603dd.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000202_jpg.rf.931e364e9117224d0dd60dcdf9258645.jpg",
+    "train",
+    "02565_jpg.rf.b5fa0017c3f57622d45c2f9fbc77874d.jpg",
+    8,
+    4
+   ],
+   [
+    "train",
+    "000264_jpg.rf.050795deeb7d5cbad506093465150837.jpg",
+    "train",
+    "02785_jpg.rf.f450c75ccce0406b70ee8ffbec631fc6.jpg",
+    2,
+    1
+   ],
+   [
+    "train",
+    "000367_jpg.rf.a498e1e02878a412f2a48fb74996ef4e.jpg",
+    "train",
+    "00491_jpg.rf.f6e13b2a1c3ec3cca43ef1eefee7b455.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000386_jpg.rf.0a39af5f24034b795793d6a573969d07.jpg",
+    "train",
+    "02527_jpg.rf.ea163cb91580ce3a6e68a1de74e94c40.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000391_jpg.rf.2edce15166086f9001e7ad25ec89ec3f.jpg",
+    "valid",
+    "00049_jpg.rf.e556f506ddf7fbc48d7657a9bc723c88.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000420_jpg.rf.7099766ed847096a1e25b204d9d74863.jpg",
+    "train",
+    "02520_jpg.rf.b7af50554cec493bfded90d27cdce2f6.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000426_jpg.rf.14f3acfd5ceabb686712a23ccd26ac35.jpg",
+    "train",
+    "01130_jpg.rf.0a280f776768dbf70232200143471ed1.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "000452_jpg.rf.db1e1c98d247ccc2ccd30d88d44ea8e2.jpg",
+    "train",
+    "01185_jpg.rf.331706a0ebbd5c6589530028689415de.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000575_jpg.rf.a146d389554ca97c99c797a845f69e78.jpg",
+    "train",
+    "02597_jpg.rf.151eca4189be2030d19da4062ff7f91a.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000577_jpg.rf.6250fdc9ab413e0361d6aacac62f9e54.jpg",
+    "train",
+    "00522_jpg.rf.47db5320afcf98d6de93429b6fe757b9.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000591_jpg.rf.3c6b9a2393774b43cd907f798a853f28.jpg",
+    "test",
+    "00470_jpg.rf.31b4b312b79a7d446f9297c746576459.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000669_jpg.rf.da55154234068e6291d1db7c9d1a1bec.jpg",
+    "train",
+    "02654_jpg.rf.29e8d0249e356995960a6eaef246b37a.jpg",
+    4,
+    0
+   ],
+   [
+    "train",
+    "000751_jpg.rf.7edffcf362057a915a2604a9e8ede356.jpg",
+    "train",
+    "00867_jpg.rf.4f5327b66a5dc58980a4e2626634fcb6.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000785_jpg.rf.4b34bd4c9d3e1e8c1abbfd8968070a26.jpg",
+    "train",
+    "02690_jpg.rf.0f701a24be0be24f6bf910ef40b4b2bb.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000788_jpg.rf.83b8dd7d1eebe624271ff528daacc1dd.jpg",
+    "train",
+    "02885_jpg.rf.2f3dd492b8eaad62e53a6349fe7543ae.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000807_jpg.rf.083cc6e739545d0978960e6b1375f4e0.jpg",
+    "train",
+    "03254_jpg.rf.29fb00c51879eada73dea593fa7c1c1a.jpg",
+    2,
+    0
+   ],
+   [
+    "train",
+    "000893_jpg.rf.be4c3c73fba69b6c1e497cb249252b93.jpg",
+    "train",
+    "00789_jpg.rf.f1454d4c4226b02090cb0c32ef196973.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "000961_jpg.rf.4af325cf471174d7f299a446f251d49f.jpg",
+    "train",
+    "02746_jpg.rf.92324c5e802078fe53d364e5f88bc883.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000968_jpg.rf.10de42f19c86ee9dad723c3d8febeb21.jpg",
+    "train",
+    "00443_jpg.rf.0f2ec164056a204b435f7811a0e4158c.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001011_jpg.rf.481e299190d2c2b714028783d537dbbc.jpg",
+    "valid",
+    "02808_jpg.rf.4da835c2962c02aa9a7d1b9c839f4a69.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001093_jpg.rf.db2d1b65af06d5b229fe8ded69e2593f.jpg",
+    "train",
+    "02762_jpg.rf.2c33edf85c3dcb7402de3ca51ff221e9.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001197_jpg.rf.0a9deb994e9f9895d211d09bde951cbe.jpg",
+    "train",
+    "02566_jpg.rf.11b613fb795b3777e8f288992760697d.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001292_jpg.rf.2fa5c31d5f6d690b86d3b479261e9fe3.jpg",
+    "train",
+    "03293_jpg.rf.3d1bc93bed349aff34f73556fef06eba.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001365_jpg.rf.a59a57189edeafd490951f481dda5377.jpg",
+    "train",
+    "03185_jpg.rf.b79b2d6817c67dd412ae7c2598b24e7a.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "001412_jpg.rf.1d28d43cfd8e70a6fe8f627b7cdd6014.jpg",
+    "train",
+    "02565_jpg.rf.b5fa0017c3f57622d45c2f9fbc77874d.jpg",
+    8,
+    3
+   ],
+   [
+    "train",
+    "001475_jpg.rf.0c2a233cbb6cf4f2688e48f331d45d95.jpg",
+    "train",
+    "02604_jpg.rf.5cb68a02aa763fa43f6d7b9ea687e8bc.jpg",
+    4,
+    2
+   ],
+   [
+    "train",
+    "001496_jpg.rf.deb266ed9f543dbb019f1e0a6f684b01.jpg",
+    "train",
+    "00021_jpg.rf.7f6f2b4eae711021c624d21bbc71a3b8.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001515_jpg.rf.7c7cab37fccd7b26783869794c2221a5.jpg",
+    "train",
+    "02677_jpg.rf.7e2a0567a996a4cf3782a33b2cb2c344.jpg",
+    0,
+    0
+   ]
+  ],
+  "roboflow_stem_matches_by_split_pair": {
+   "v5_train->old_train": 110,
+   "v5_train->old_valid": 23,
+   "v5_train->old_test": 16,
+   "v5_valid->old_train": 52,
+   "v5_valid->old_valid": 11,
+   "v5_valid->old_test": 6,
+   "v5_test->old_train": 36,
+   "v5_test->old_valid": 2,
+   "v5_test->old_test": 5
+  },
+  "native_aspect_of_matched_originals_strict": {
+   "n": 110,
+   "square_0.95_1.05": 4,
+   "w_over_h_median": 1.5,
+   "w_over_h_p5_p95": [
+    0.667,
+    1.664
+   ]
+  }
+ },
+ "overlap_with_current_project_dataset_v9_recomputed": {
+  "exact_sha_matches": 0,
+  "exact_examples": [],
+  "near_dup_pairs": 111,
+  "near_dup_by_split_pair": {
+   "v9_train->old_train": 58,
+   "v9_train->old_test": 11,
+   "v9_train->old_valid": 5,
+   "v9_valid->old_train": 12,
+   "v9_valid->old_valid": 3,
+   "v9_valid->old_test": 4,
+   "v9_test->old_train": 14,
+   "v9_test->old_test": 3,
+   "v9_test->old_valid": 1
+  },
+  "v9_images_with_near_dup_in_old": 107,
+  "old_test_images_matched": 18,
+  "old_valid_images_matched": 8,
+  "near_dup_examples": [
+   [
+    "train",
+    "000202_jpg.rf.39a90d7236319cbe6125ce3b68971a32.jpg",
+    "train",
+    "02565_jpg.rf.b5fa0017c3f57622d45c2f9fbc77874d.jpg",
+    8,
+    4
+   ],
+   [
+    "train",
+    "000264_jpg.rf.050795deeb7d5cbad506093465150837.jpg",
+    "train",
+    "02785_jpg.rf.f450c75ccce0406b70ee8ffbec631fc6.jpg",
+    2,
+    1
+   ],
+   [
+    "train",
+    "000302_jpg.rf.0e884d34efa9ede6f07ca356459cf0d1.jpg",
+    "train",
+    "01063_jpg.rf.fd161ac137c49c18abd9dd92518105b8.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "000367_jpg.rf.bb3270725c528238b5a6740a35edaabc.jpg",
+    "train",
+    "00491_jpg.rf.f6e13b2a1c3ec3cca43ef1eefee7b455.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000386_jpg.rf.08a313c8ba1a84436631fa1f40565c81.jpg",
+    "train",
+    "02527_jpg.rf.ea163cb91580ce3a6e68a1de74e94c40.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000420_jpg.rf.6c23c134f684b6cf76d072ef39a0a3f6.jpg",
+    "train",
+    "02520_jpg.rf.b7af50554cec493bfded90d27cdce2f6.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000452_jpg.rf.5c6051fed6cd9237ce24908a5eb39c27.jpg",
+    "train",
+    "01185_jpg.rf.331706a0ebbd5c6589530028689415de.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000497_jpg.rf.aac5ca193951e3e898d0f3dde01e18f0.jpg",
+    "test",
+    "02627_jpg.rf.c2e6d9fee789467ee676e26c03409bac.jpg",
+    2,
+    0
+   ],
+   [
+    "train",
+    "000575_jpg.rf.a146d389554ca97c99c797a845f69e78.jpg",
+    "train",
+    "02597_jpg.rf.151eca4189be2030d19da4062ff7f91a.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000669_jpg.rf.da55154234068e6291d1db7c9d1a1bec.jpg",
+    "train",
+    "02654_jpg.rf.29e8d0249e356995960a6eaef246b37a.jpg",
+    4,
+    0
+   ],
+   [
+    "train",
+    "000704_jpg.rf.8a4a9172ab4cef209a3cabbd61c92516.jpg",
+    "train",
+    "00196_jpg.rf.8a2f5a3beb19458740c8a3e809e85c31.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000704_jpg.rf.8a4a9172ab4cef209a3cabbd61c92516.jpg",
+    "train",
+    "00524_jpg.rf.e73ac31c1f540a58662f63905f44e9c5.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000751_jpg.rf.7edffcf362057a915a2604a9e8ede356.jpg",
+    "train",
+    "00867_jpg.rf.4f5327b66a5dc58980a4e2626634fcb6.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000753_jpg.rf.672652b029a2b5bde7f89e338ed3857e.jpg",
+    "test",
+    "00907_jpg.rf.cd37ae1a7c2b3305afb2aca000ebd36f.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000753_jpg.rf.672652b029a2b5bde7f89e338ed3857e.jpg",
+    "test",
+    "helmet_jacket_01011_jpg.rf.4c1d161d4de2ed1923bb59ff07ce2ef1.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000788_jpg.rf.83b8dd7d1eebe624271ff528daacc1dd.jpg",
+    "train",
+    "02885_jpg.rf.2f3dd492b8eaad62e53a6349fe7543ae.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "000807_jpg.rf.083cc6e739545d0978960e6b1375f4e0.jpg",
+    "train",
+    "03254_jpg.rf.29fb00c51879eada73dea593fa7c1c1a.jpg",
+    2,
+    0
+   ],
+   [
+    "train",
+    "000968_jpg.rf.10de42f19c86ee9dad723c3d8febeb21.jpg",
+    "train",
+    "00443_jpg.rf.0f2ec164056a204b435f7811a0e4158c.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001093_jpg.rf.db2d1b65af06d5b229fe8ded69e2593f.jpg",
+    "train",
+    "02762_jpg.rf.2c33edf85c3dcb7402de3ca51ff221e9.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001197_jpg.rf.0a9deb994e9f9895d211d09bde951cbe.jpg",
+    "train",
+    "02566_jpg.rf.11b613fb795b3777e8f288992760697d.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001248_jpg.rf.b2090c9569c2999da4c28352bbd42d28.jpg",
+    "test",
+    "00440_jpg.rf.844275071673d3808167fa8605d1ae7f.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "001365_jpg.rf.a59a57189edeafd490951f481dda5377.jpg",
+    "train",
+    "03185_jpg.rf.b79b2d6817c67dd412ae7c2598b24e7a.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "001412_jpg.rf.1d28d43cfd8e70a6fe8f627b7cdd6014.jpg",
+    "train",
+    "02565_jpg.rf.b5fa0017c3f57622d45c2f9fbc77874d.jpg",
+    8,
+    3
+   ],
+   [
+    "train",
+    "001475_jpg.rf.0c2a233cbb6cf4f2688e48f331d45d95.jpg",
+    "train",
+    "02604_jpg.rf.5cb68a02aa763fa43f6d7b9ea687e8bc.jpg",
+    4,
+    2
+   ],
+   [
+    "train",
+    "001515_jpg.rf.7c7cab37fccd7b26783869794c2221a5.jpg",
+    "train",
+    "02677_jpg.rf.7e2a0567a996a4cf3782a33b2cb2c344.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001524_jpg.rf.511192b8dd3ef309ef9f92586b16c5c7.jpg",
+    "train",
+    "02625_jpg.rf.081c44ec1c897f4f51bbfd88850767d3.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001526_jpg.rf.0d17a7eb03cbe6bcde7655a1690fef9c.jpg",
+    "valid",
+    "00212_jpg.rf.1fe249110927c430de0ee4ac19f65f70.jpg",
+    0,
+    1
+   ],
+   [
+    "train",
+    "001589_jpg.rf.901d26cd382cba39634111e3ce63d177.jpg",
+    "train",
+    "02657_jpg.rf.07fda2dc82cbfff4b4ba8343434383fc.jpg",
+    8,
+    6
+   ],
+   [
+    "train",
+    "001660_jpg.rf.a956da1384366c89d0d97eda9ed8c241.jpg",
+    "test",
+    "02592_jpg.rf.d51aba72f7037e3297a769cfcf53d7c6.jpg",
+    0,
+    0
+   ],
+   [
+    "train",
+    "001682_jpg.rf.8cd08e23b34fbd3b25ee08bc303c4643.jpg",
+    "train",
+    "03272_jpg.rf.513ab730be9c357fd56b96af99463c43.jpg",
+    2,
+    1
+   ]
+  ],
+  "roboflow_stem_matches_by_split_pair": {
+   "v9_train->old_train": 54,
+   "v9_train->old_valid": 10,
+   "v9_train->old_test": 6,
+   "v9_valid->old_train": 17,
+   "v9_valid->old_valid": 1,
+   "v9_test->old_train": 11,
+   "v9_test->old_valid": 3,
+   "v9_test->old_test": 2
+  },
+  "native_aspect_of_matched_originals_strict": {
+   "n": 105,
+   "square_0.95_1.05": 4,
+   "w_over_h_median": 1.5,
+   "w_over_h_p5_p95": [
+    0.667,
+    1.643
+   ]
+  }
+ },
+ "cross_version_v5_v9": {
+  "matches_by_method": {
+   "exact_sha": 6492,
+   "near_strict": 13
+  },
+  "v5_images_matched_to_v9_exact_or_name_or_strict": 6505,
+  "v5_images_only_loose_or_no_match": 3168,
+  "v5_images_no_match_at_all": 3168,
+  "v9_images_with_no_v5_counterpart": 5,
+  "v9_unmatched_examples": [
+   "train/00060_jpg.rf.b39d53b51b44aa6b0e8361dfb5264f5d.jpg",
+   "train/image_300_jpg.rf.fd0475dc20e12c507aac2e260ffd654e.jpg",
+   "train/r336_jpg.rf.c648fb0d03a99f11aab4a85b46787301.jpg",
+   "valid/ppe_0941_jpg.rf.86e5c2e44f1c2be92902a3ff542560dc.jpg",
+   "test/image_226_jpg.rf.0c67d8b8b486a33e3f7c0c93629a4335.jpg"
+  ],
+  "v9_images_matched_by_several_v5": 19,
+  "same_roboflow_source_stem_v5_v9": 6515,
+  "split_assignment_of_matched_pairs": {
+   "v5_train->v9_train": 3484,
+   "v5_train->v9_valid": 801,
+   "v5_train->v9_test": 691,
+   "v5_valid->v9_train": 653,
+   "v5_valid->v9_valid": 151,
+   "v5_valid->v9_test": 135,
+   "v5_test->v9_test": 62,
+   "v5_test->v9_train": 441,
+   "v5_test->v9_valid": 87
+  },
+  "label_comparison_on_matched_pairs": {
+   "pairs_compared": 6505,
+   "identical_label_sets": 5694,
+   "boxes_v5": 23314,
+   "boxes_v9": 26931,
+   "boxes_matched_same_class": 23287,
+   "boxes_class_changed": 1,
+   "boxes_only_in_v5_removed_in_v9": 26,
+   "boxes_only_in_v9_added_in_v9": 3643,
+   "pairs_v9_more_boxes": 799,
+   "pairs_v9_fewer_boxes": 12
+  },
+  "class_changes_v5_to_v9": {
+   "person->vest": 1
+  },
+  "per_class_boxes_on_matched_pairs": {
+   "helmet_v5": 16478,
+   "helmet_v9": 16494,
+   "no helmet_v5": 1996,
+   "no helmet_v9": 1990,
+   "no vest_v5": 522,
+   "no vest_v9": 3510,
+   "person_v5": 1648,
+   "person_v9": 2261,
+   "vest_v5": 2670,
+   "vest_v9": 2676
+  },
+  "v5_only_images_stats": {
+   "images": 3168,
+   "background_images_no_boxes": 0,
+   "instances": {
+    "no helmet": 3503,
+    "no vest": 291,
+    "person": 48844,
+    "vest": 12,
+    "helmet": 1
+   },
+   "label_rows": 52651,
+   "images_containing_class": {
+    "no vest": 116,
+    "no helmet": 521,
+    "person": 2661,
+    "vest": 5,
+    "helmet": 1
+   },
+   "boxes_per_image_mean": 16.62,
+   "boxes_per_image_max": 134,
+   "top_image_sizes": {
+    "640x640": 3168
+   },
+   "distinct_image_sizes": 1,
+   "label_scope_combinations": {
+    "head+torso+person": 54,
+    "head+person": 21,
+    "head": 443,
+    "+torso": 61,
+    "head+torso": 3,
+    "+person": 2585,
+    "+torso+person": 1
+   }
+  },
+  "v5_only_top_families": {
+   "DSC_#": 1334,
+   "#": 839,
+   "crowd#_#": 484,
+   "DJI_#_#": 282,
+   "Video#_#": 89,
+   "#_#_#": 74,
+   "crowd_#": 36,
+   "sleeveless-shirt#": 17,
+   "unrecognizable-person-co": 4,
+   "road_construction_asphal": 3,
+   "AightOne#": 1,
+   "image_#": 1,
+   "r#": 1,
+   "#_JPG": 1,
+   "Image_ipg-#-": 1,
+   "PPE_Data_#": 1
+  },
+  "top_families_v5": {
+   "#": 6279,
+   "DSC_#": 1335,
+   "crowd#_#": 484,
+   "DJI_#_#": 282,
+   "r#": 231,
+   "image_#": 225,
+   "construction-work-mp#-fr": 136,
+   "Video#_#": 94,
+   "#_#_#": 74,
+   "Aitin#": 63,
+   "ppe_#": 45,
+   "Photin#": 44,
+   "Twalv#": 43,
+   "Tan#": 40,
+   "crowd_#": 36,
+   "KakaoTalk_#_#_#": 32,
+   "AightOne#": 29,
+   "Nein#": 27,
+   "ppe-#-mp#-frame-#": 24,
+   "ppe#-mp#-frame-#": 21,
+   "thumb#": 18,
+   "sleeveless-shirt#": 17,
+   "AightSird#": 14,
+   "images-#-#-#T#": 12,
+   "TsirinOne#": 10,
+   "TsirinTu#": 10,
+   "image_#-#-": 8,
+   "AightDuo#": 7,
+   "#_#": 6,
+   "gettyimages-#-#x#": 4
+  },
+  "top_families_v9": {
+   "#": 5431,
+   "r#": 228,
+   "image_#": 222,
+   "construction-work-mp#-fr": 136,
+   "Aitin#": 63,
+   "ppe_#": 45,
+   "Photin#": 44,
+   "Twalv#": 43,
+   "Tan#": 40,
+   "KakaoTalk_#_#_#": 32,
+   "AightOne#": 28,
+   "Nein#": 27,
+   "ppe-#-mp#-frame-#": 24,
+   "ppe#-mp#-frame-#": 21,
+   "thumb#": 18,
+   "AightSird#": 14,
+   "images-#-#-#T#": 12,
+   "TsirinOne#": 10,
+   "TsirinTu#": 10,
+   "image_#-#-": 8,
+   "AightDuo#": 7,
+   "#_#": 6,
+   "Video#_#": 4,
+   "gettyimages-#-#x#": 4,
+   "#-serious-male-construct": 2,
+   "construction-worker#_gra": 2,
+   "images#": 2,
+   "r#_png": 2,
+   "DSC_#": 1,
+   "download-#-": 1
+  }
+ },
+ "contact_sheets": [
+  "random_train.jpg",
+  "random_valid.jpg",
+  "random_test.jpg",
+  "class_0_helmet.jpg",
+  "class_1_no_helmet.jpg",
+  "class_2_no_vest.jpg",
+  "class_3_person.jpg",
+  "class_4_vest.jpg",
+  "suspect_person_without_head_label.jpg",
+  "suspect_person_without_torso_label.jpg",
+  "near_duplicates_cross_split.jpg",
+  "overlap_with_old_dataset.jpg",
+  "v5_only_images.jpg",
+  "v5_vs_v9_label_differences.jpg",
+  "v9_only_images.jpg",
+  "highest_black_area.jpg",
+  "lowest_sharpness.jpg"
+ ]
+}

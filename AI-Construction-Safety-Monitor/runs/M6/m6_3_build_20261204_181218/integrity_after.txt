@@ -1,0 +1,16 @@
+protected: 21616 417204f8bbcd728367a64fd087db01f58240c9c9898c1d1415b926a2b298b470 -> 21616 417204f8bbcd728367a64fd087db01f58240c9c9898c1d1415b926a2b298b470
+PROTECTED_IDENTICAL
+PROD_FREEZE_IDENTICAL
+fac43e356133b91926dc4f9061fa3111d73286b923ab4f8ffd627babdd655df3 *-
+CHECKPOINTS_IDENTICAL
+--- files newer than build start outside runs/M6/m6_3_build_20261204_181218 and dataset/derived (excl. .venv-gpu, __pycache__):
+--- end
+derived caches: 0
+original dataset entries newer than start: 0
+total 765
+drwxr-xr-x 1 seiff 197609      0 2026-12-03 17:47:11.002081500 +0200 .
+drwxr-xr-x 1 seiff 197609      0 2026-12-02 23:14:58.906217100 +0200 ..
+-rw-r--r-- 1 seiff 197609 773236 2026-12-03 17:47:11.001089400 +0200 Arial.ttf
+-rw-r--r-- 1 seiff 197609    510 2026-12-02 23:14:58.933951500 +0200 settings.json
+-rw-r--r-- 1 seiff 197609 157 2026-12-02 20:20:47.427304600 +0200 .gitignore
+backend 200 vite 200

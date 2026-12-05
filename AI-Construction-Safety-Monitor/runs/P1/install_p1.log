@@ -1,0 +1,15 @@
+### P1 pip install sqlalchemy pymysql 2026-12-02T23:28:33+02:00
+Collecting sqlalchemy
+  Downloading sqlalchemy-2.1.9-cp314-cp314-win_amd64.whl.metadata (9.9 kB)
+Collecting pymysql
+  Downloading pymysql-1.2.4-py3-none-any.whl.metadata (4.2 kB)
+Requirement already satisfied: typing-extensions>=4.6.0 in .\.venv\Lib\site-packages (from sqlalchemy) (4.16.0)
+Downloading sqlalchemy-2.1.9-cp314-cp314-win_amd64.whl (2.5 MB)
+   ---------------------------------------- 2.5/2.5 MB 3.5 MB/s  0:00:00
+Downloading pymysql-1.2.4-py3-none-any.whl (46 kB)
+Installing collected packages: sqlalchemy, pymysql
+
+Successfully installed pymysql-1.2.4 sqlalchemy-2.1.9
+EXIT 0
+No broken requirements found.
+PIPCHECK 0

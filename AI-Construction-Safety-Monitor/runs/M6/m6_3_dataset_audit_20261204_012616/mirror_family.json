@@ -1,0 +1,38 @@
+{
+ "families_top": {
+  "#|train": 1251,
+  "#|test": 281,
+  "#|valid": 252,
+  "helmet_jacket_#|train": 214,
+  "helmet_jacket_#|valid": 50,
+  "reflectivevest#|train": 46,
+  "reflectivevest-#|train": 43,
+  "helmet_jacket_#|test": 42,
+  "IMG_#|train": 24,
+  "reflectivevest-#|valid": 14,
+  "final-image-#-|train": 13,
+  "reflectivevest#|valid": 13,
+  "reflectivevest#|test": 11,
+  "S__#|train": 9,
+  "IMG_#|valid": 7
+ },
+ "helmet_jacket_family_by_split": {
+  "train": 214,
+  "valid": 50,
+  "test": 42
+ },
+ "self_mirrored_threshold": "left half vs mirrored right half mean abs diff / std < 0.08",
+ "self_mirrored_images_by_split": {},
+ "self_mirrored_by_family": {},
+ "self_mirrored_with_labels_on_one_half_only": 0,
+ "self_mirrored_with_unequal_left_right_label_counts": 0,
+ "test_clean_images_with_mirrored_cross_split_evidence": [
+  "helmet_jacket_00857_jpg.rf.0bf93cd6e72b1f390b8576187e9f53dc.jpg",
+  "helmet_jacket_01370_jpg.rf.e0b3e15960d2317b4edc258a52e149b8.jpg",
+  "helmet_jacket_01491_jpg.rf.5ab6c4a6f4250abbba41ae1538aa0362.jpg",
+  "helmet_jacket_01893_jpg.rf.f9ad81f66b7a8e6042f3be7579811868.jpg",
+  "helmet_jacket_01978_jpg.rf.c9fd156d7007996cf0a915bd779f42ae.jpg",
+  "helmet_jacket_08579_jpg.rf.3e29ce6042590d48e75acff620cfe2d7.jpg",
+  "helmet_jacket_09016_jpg.rf.0a03522eba46961daa457233f09300e4.jpg"
+ ]
+}

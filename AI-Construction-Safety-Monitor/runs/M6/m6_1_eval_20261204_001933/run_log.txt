@@ -1,0 +1,55 @@
+=== best.pt@320
+  valid mAP50 0.6714  test-clean mAP50 0.6202  mAP50-95 0.4290  0.0228s/img  thr_f1 {'Helmet': 0.32, 'NoHelmet': 0.44, 'NoVest': 0.31, 'Vest': 0.31}
+=== best.pt@416
+  valid mAP50 0.6627  test-clean mAP50 0.6371  mAP50-95 0.4377  0.0218s/img  thr_f1 {'Helmet': 0.41, 'NoHelmet': 0.45, 'NoVest': 0.23, 'Vest': 0.44}
+=== best.pt@640
+  valid mAP50 0.6091  test-clean mAP50 0.6177  mAP50-95 0.4126  0.0332s/img  thr_f1 {'Helmet': 0.45, 'NoHelmet': 0.67, 'NoVest': 0.58, 'Vest': 0.37}
+=== best_416.pt@320
+  valid mAP50 0.6578  test-clean mAP50 0.6211  mAP50-95 0.4205  0.0208s/img  thr_f1 {'Helmet': 0.39, 'NoHelmet': 0.4, 'NoVest': 0.47, 'Vest': 0.31}
+=== best_416.pt@416
+  valid mAP50 0.6855  test-clean mAP50 0.6455  mAP50-95 0.4428  0.0253s/img  thr_f1 {'Helmet': 0.38, 'NoHelmet': 0.44, 'NoVest': 0.51, 'Vest': 0.45}
+=== best_416.pt@640
+  valid mAP50 0.6319  test-clean mAP50 0.6353  mAP50-95 0.4348  0.0328s/img  thr_f1 {'Helmet': 0.41, 'NoHelmet': 0.51, 'NoVest': 0.52, 'Vest': 0.37}
+{
+ "harness": "scripts/m5_eval_copy.py (byte-identical copy of M5 Phase 1 m5_eval.py, sha256 c1bb0c2e...)",
+ "device": "cpu (production .venv)",
+ "nms_conf": 0.001,
+ "nms_iou": 0.7,
+ "max_det": 300,
+ "threshold_sweep": [
+  0.05,
+  0.8,
+  0.01
+ ],
+ "threshold_match_iou": 0.5,
+ "test_clean_excluded_frames": [
+  "00679_jpg.rf.e6cc1fa623962906e09c8ace3c3947a7.jpg",
+  "00699_jpg.rf.6a9d16258d6d136489cff1df9be3cb24.jpg",
+  "00702_jpg.rf.4c4a06cdaf2cd2106b9b6c92b44512b2.jpg",
+  "00706_jpg.rf.2f091aaec41d918a882967b209b098ec.jpg",
+  "00717_jpg.rf.9cec5c9b30da4a3932422e9f23b7d590.jpg",
+  "00719_jpg.rf.a690974ebd3a0188a0d30b5939c39a1e.jpg",
+  "00721_jpg.rf.c55bede6add835754b3ae1758d9e4c21.jpg",
+  "00731_jpg.rf.cd81c2174f1797a8c292465b4a8f9298.jpg",
+  "00738_jpg.rf.0e1640254987ab5f3cb820d07e25a314.jpg"
+ ],
+ "checkpoint_sha256_before": {
+  "best.pt": "949868ad6938a30ac1b380c25e0ceb6eebb17ece9fbf0a00953b453143503f23",
+  "best_416.pt": "40ec20e979774f34d9efc4bbbe64321b569f5776a304f3e16bf4a9403ebc4e63"
+ },
+ "checkpoint_sha256_after": {
+  "best.pt": "949868ad6938a30ac1b380c25e0ceb6eebb17ece9fbf0a00953b453143503f23",
+  "best_416.pt": "40ec20e979774f34d9efc4bbbe64321b569f5776a304f3e16bf4a9403ebc4e63"
+ },
+ "read_only_manifest_before": {
+  "files": 8180,
+  "sha256": "652312772520807ddfc4009697f63c6c53a973207fc23c5f74cf6546c40ddfca"
+ },
+ "read_only_manifest_after": {
+  "files": 8180,
+  "sha256": "652312772520807ddfc4009697f63c6c53a973207fc23c5f74cf6546c40ddfca"
+ },
+ "manifest_identical": true,
+ "total_seconds": 164.0
+}
+exit 0

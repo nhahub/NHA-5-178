@@ -1,0 +1,410 @@
+{
+ "jobId": "41a9fdcc-7b74-4c46-88f2-7d90263400af",
+ "steps": [
+  {
+   "name": "page_loaded",
+   "jobHeader": "VIDEO PROCESSING JOB\n\n8964295-uhd_3840_2160_25fps.mp4\n\nJob 41a9fdcc-7b74-4c46-88f2-7d90263400af\n\nCompleted",
+   "panel": "Annotated video\nOPTIONAL\nNot generated\n\nCreate a playable copy of this video with the existing detections drawn on it. No new analysis is run, and this job, its results and its incidents are not changed.\n\nGenerate annotated video"
+  },
+  {
+   "name": "already_ready",
+   "alreadyReady": false
+  },
+  {
+   "name": "generation_requested",
+   "panel": "Annotated video\nOPTIONAL\nRendering\nDrawing results on the video…"
+  },
+  {
+   "name": "rendering_progress_seen",
+   "panel": "Annotated video\nOPTIONAL\nRendering\nDrawing results on the video… frame 1 of 206\n0%"
+  },
+  {
+   "name": "ready",
+   "secondsFromClick": 6.318,
+   "panel": "Annotated video\nOPTIONAL\nReady\n\nBoxes are the job's existing AI results, drawn at the frames where they were analysed (ANALYSED). Between analysed frames the last result is repeated with thinner boxes and a HELD from t=… label; frames with no valid result say NOT ANALYSED and show no boxes. Dashed boxes are No helmet / No vest. Unverified model output: it requires human review.\n\nResolution\n1280 × 720\nFrame rate\n25 fps (206 frames, original rate)\nAnalysed / held / not analysed\n17 / 189 / 0\nFile size\n20.8 MiB\nAudio\nNone\nDownload MP4"
+  },
+  {
+   "name": "metadata",
+   "src": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "videoWidth": 1280,
+   "videoHeight": 720,
+   "duration": 8.24,
+   "error": null,
+   "canPlayH264": "probably"
+  },
+  {
+   "name": "play",
+   "from": 0,
+   "after1500ms": 1.5016,
+   "paused": false,
+   "error": null,
+   "droppedFrames": 0,
+   "totalFrames": 41
+  },
+  {
+   "name": "seek",
+   "seeks": [
+    {
+     "requested": 5,
+     "currentTime": 5,
+     "ms": 41
+    },
+    {
+     "requested": 1.2,
+     "currentTime": 1.2,
+     "ms": 18
+    },
+    {
+     "requested": 0.2,
+     "currentTime": 0.2,
+     "ms": 4
+    },
+    {
+     "requested": 7.5,
+     "currentTime": 7.5,
+     "ms": 23
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "download",
+   "file": "8964295-uhd_3840_2160_25fps_annotated.mp4",
+   "bytes": 21811499
+  },
+  {
+   "name": "after_reload",
+   "jobHeader": "VIDEO PROCESSING JOB\n\n8964295-uhd_3840_2160_25fps.mp4\n\nJob 41a9fdcc-7b74-4c46-88f2-7d90263400af\n\nCompleted",
+   "sameHeader": true,
+   "panelStatus": "Ready"
+  }
+ ],
+ "network": [
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 202,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "range": "bytes=0-"
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 0-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "range": "bytes=21790720-"
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 21790720-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "range": "bytes=65536-"
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 65536-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "range": "bytes=2162688-"
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 2162688-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "range": "bytes=6488064-"
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 6488064-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?download=1&v=2026-12-04T21%3A36%3A13Z",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?download=1&v=2026-12-04T21%3A36%3A13Z",
+   "status": 200,
+   "contentRange": null,
+   "disposition": "attachment; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "status": 200,
+   "contentRange": null,
+   "disposition": null
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "range": "bytes=0-"
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 0-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "range": "bytes=21790720-"
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 21790720-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "range": "bytes=65536-"
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 65536-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  }
+ ],
+ "rangeResponses": [
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 0-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 21790720-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 65536-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 2162688-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 6488064-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 0-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 21790720-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  },
+  {
+   "kind": "response",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z",
+   "status": 206,
+   "contentRange": "bytes 65536-21811498/21811499",
+   "disposition": "inline; filename=\"8964295-uhd_3840_2160_25fps_annotated.mp4\""
+  }
+ ],
+ "mutatingRequests": [
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated",
+   "range": null
+  }
+ ],
+ "consoleErrors": []
+}

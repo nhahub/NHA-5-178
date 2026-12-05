@@ -1,0 +1,5 @@
+[     5s] manifest checked 0 mismatches
+[    45s] decoded {'train': 7762, 'valid': 326, 'test_clean_v2': 327}
+[    48s] {"leakage": {"train_B__vs__valid_v2": {"exact_sha256": 0, "near_std": 0, "near_loose": 0, "mirrored": 0}, "train_B__vs__test_clean_v2": {"exact_sha256": 0, "near_std": 0, "near_loose": 0, "mirrored": 0}, "valid_v2__vs__test_clean_v2": {"exact_sha256": 0, "near_std": 0, "near_loose": 0, "mirrored": 0}}, "sequences_spanning_splits": [], "v9_remap_check": {"labels_checked": 6145, "mismatches": 0, "person_rows_dropped": 2205}, "original_dataset_tree": {"files": 8179, "sha256": "072ca68f038a70070862a8c71f05cc32e904a5cfcfa45252808ca559702c057b", "identical_to_m6_3": true}}
+[    48s] pairing {} warnings {"train:WARN_contradictory_overlap_iou_gt_0.6": 3, "train:WARN_tiny_box_lt_3px": 1, "train:WARN_duplicate_box_same_class_iou_gt_0.9": 7}
+[    48s] manifest {"rows": 8415, "files_on_disk_match_manifest": true, "unexpected_files": [], "missing_files": [], "labels_cache_present": []} mismatches 0

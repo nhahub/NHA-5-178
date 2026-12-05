@@ -1,0 +1,13 @@
+OVERVIEW before {"Total incidents":4,"Awaiting review":4,"Confirmed violations":0,"Dismissed":0}
+BUTTON while saving Saving… [disabled] | Cancel [disabled]
+CONFIRM result Review saved Incident #1 was confirmed as a violation. Statistics have been updated.
+CONFIRM record Confirmed as a PPE violation | Reviewer | Site Supervisor | Reviewed | Dec 2, 2026, 11:57 PM | Note | Worker on site without a helmet.
+NAV pending badge 3
+DISMISS record Dismissed by reviewer | Reviewer | Unnamed reviewer (dashboard) | Reviewed | Dec 2, 2026, 11:57 PM | Note | Vest is present but partly hidden; false positive.
+OTHER reviewer POST 200
+CONFLICT alert Review was not saved Incident 3 was already reviewed (confirmed). (HTTP 409 · already_reviewed). Showing the current state from the server.
+CONFLICT record now Confirmed as a PPE violation | Reviewer | Other supervisor (E2E script) | Reviewed | Dec 2, 2026, 11:57 PM | Note | No note
+OVERVIEW after {"Total incidents":4,"Awaiting review":1,"Confirmed violations":2,"Dismissed":1}
+BREAKDOWN after [["Missing helmet",["Needs review 0","Confirmed violation 1","Dismissed 0"]],["Missing safety vest",["Needs review 1","Confirmed violation 1","Dismissed 1"]]]
+FILTER confirmed #3,#1
+CONSOLE ERRORS []

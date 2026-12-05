@@ -1,0 +1,18 @@
+status ref=complete new=complete; errors ref=0 new=0
+decoded ref=206 new=206; sampled ref=17 new=17
+setting target_fps: ref=2.0 new=2.0
+setting person_imgsz: ref=640 new=640
+setting ppe_imgsz: ref=320 new=320
+setting detector_confidence: ref=0.25 new=0.25
+setting association_confidence: ref=0.5 new=0.5
+frame indices identical: True
+frames with different person count: 0; with different (helmet,vest) statuses: 0; with different PPE count: 0
+max |confidence diff| on matched PPE: 0.000001; max box coord diff (px): 0.000
+frame0 people ref=[('PRESENT', 'PRESENT'), ('PRESENT', 'MISSING')]
+frame0 people new=[('PRESENT', 'PRESENT'), ('PRESENT', 'MISSING')]
+elapsed ref=11.6s new=6.5s
+incidents ref=1 new=1; status ref=complete new=complete
+incident keys: ['confidence', 'decision', 'dedup_person_id', 'evidence', 'frame_index', 'person_box', 'person_confidence', 'person_id', 'ppe_type', 'review_status', 'timestamp_seconds']
+ref incidents: [{"timestamp_seconds": 0.0, "frame_index": 0, "person_id": 2, "dedup_person_id": 2, "person_box": [2045.0657958984375, 258.8770751953125, 3200.43115234375, 2142.691650390625], "person_confidence": 0.9372314810752869, "ppe_type": "vest", "decision": "MISSING", "confidence": 0.6170954704284668, "evidence": [{"detection_id": 3, "class_name": "NoVest", "box": [2138.975830078125, 820.5948486328125, 3097.768798828125, 1808.4405517578125], "confidence": 0.6170954704284668, "region_overlap": 0.9569651249463698}], "review_status": "unverified_model_output"}]
+new incidents: [{"timestamp_seconds": 0.0, "frame_index": 0, "person_id": 2, "dedup_person_id": 2, "person_box": [2045.0657958984375, 258.8770751953125, 3200.43115234375, 2142.691650390625], "person_confidence": 0.9372316002845764, "ppe_type": "vest", "decision": "MISSING", "confidence": 0.6170953512191772, "evidence": [{"detection_id": 3, "class_name": "NoVest", "box": [2138.975830078125, 820.5948486328125, 3097.768798828125, 1808.4407958984375], "confidence": 0.6170953512191772, "region_overlap": 0.9569648884377681}], "review_status": "unverified_model_output"}]
+frames whose PPE class sequence differs: 0; total PPE detections new=68 ref=68

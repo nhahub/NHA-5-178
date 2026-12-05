@@ -1,0 +1,51 @@
+{
+ "option": "B",
+ "smoke": true,
+ "data_yaml": "C:\\My Files\\depi-main\\depi-main\\AI-Construction-Safety-Monitor\\dataset\\derived\\ppe_m6_v1\\data_B.yaml",
+ "data_yaml_sha256": "fa7c53b7584e43cd4c34ec425ac89539c8a37c205c310f1312ddf52ada91c567",
+ "init_checkpoint": "C:\\My Files\\depi-main\\depi-main\\AI-Construction-Safety-Monitor\\runs\\M6\\m6_4_common_20261204_183958\\init\\yolov8n_coco_init.pt",
+ "init_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+ "hyperparameters": {
+  "imgsz": 640,
+  "epochs": 2,
+  "patience": 100,
+  "batch": 32,
+  "workers": 6,
+  "optimizer": "SGD",
+  "lr0": 0.01,
+  "lrf": 0.01,
+  "momentum": 0.937,
+  "weight_decay": 0.0005,
+  "warmup_epochs": 3.0,
+  "cos_lr": false,
+  "close_mosaic": 10,
+  "seed": 20261204,
+  "deterministic": true,
+  "amp": true,
+  "cache": false,
+  "device": 0,
+  "pretrained": true,
+  "plots": true,
+  "val": true,
+  "exist_ok": false,
+  "verbose": true,
+  "fraction": 0.25
+ },
+ "torch": "2.14.1+cu130",
+ "cuda": "13.0",
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+ "train_seconds": 75.0,
+ "init_sha256_after": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+ "weights": {
+  "best.pt": "46b458ca7bd7a17a65a46ed69e229f4c89d25255bb2d6622107b83e0c9bb7745",
+  "last.pt": "cfdadb6009f1159a859202d758f9d268c6b4180d6cd3c5a53982d8bc500232b2"
+ },
+ "gpu_memory_peak": {
+  "epoch": 3,
+  "time": "18:43:01",
+  "max_alloc_GB": 3.8,
+  "max_reserved_GB": 4.408,
+  "amp": true,
+  "fitness": 0.32931
+ }
+}

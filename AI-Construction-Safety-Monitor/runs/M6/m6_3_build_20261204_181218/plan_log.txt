@@ -1,0 +1,4 @@
+[    16s] ours decoded {'train': 1600, 'valid': 343, 'test': 343}
+[    39s] v9 decoded {'train': 4570, 'valid': 1036, 'test': 885}
+[    40s] planned leakage {"train_B__vs__valid_v2": {"exact_sha256": 0, "near_std": 0, "near_loose": 0, "mirrored": 0}, "train_B__vs__test_clean_v2": {"exact_sha256": 0, "near_std": 0, "near_loose": 0, "mirrored": 0}, "valid_v2__vs__test_clean_v2": {"exact_sha256": 0, "near_std": 0, "near_loose": 0, "mirrored": 0}} sequences []
+[    40s] plan written C:\My Files\depi-main\depi-main\AI-Construction-Safety-Monitor\runs\M6\m6_3_build_20261204_181218\plan

@@ -1,0 +1,8 @@
+already_ready {"alreadyReady":false}
+rendering_progress_seen {"panel":"Annotated video\nOPTIONAL\nRendering\nDrawing results on the video… frame 1 of 206\n0%"}
+ready {"secondsFromClick":6.318,"panel":"Annotated video\nOPTIONAL\nReady\n\nBoxes are the job's existing AI results, drawn at the frames where they were analysed (ANALYSED). Between analysed frames the last result is repeated with thinner boxes and a HELD from t=… label; frames with no valid result say NOT ANALYSED and show no boxes. Dashed boxes are No helmet / No vest. Unverified model output
+metadata {"src":"/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated/video?v=2026-12-04T21%3A36%3A13Z","videoWidth":1280,"videoHeight":720,"duration":8.24,"error":null,"canPlayH264":"probably"}
+play {"from":0,"after1500ms":1.5016,"paused":false,"error":null,"droppedFrames":0,"totalFrames":41}
+seek {"seeks":[{"requested":5,"currentTime":5,"ms":41},{"requested":1.2,"currentTime":1.2,"ms":18},{"requested":0.2,"currentTime":0.2,"ms":4},{"requested":7.5,"currentTime":7.5,"ms":23}],"ok":true}
+download {"file":"8964295-uhd_3840_2160_25fps_annotated.mp4","bytes":21811499}
+range responses 8 mutating [{"kind":"request","method":"POST","url":"/videos/41a9fdcc-7b74-4c46-88f2-7d90263400af/annotated","range":null}] console errors 0

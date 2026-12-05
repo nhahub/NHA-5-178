@@ -1,0 +1,74 @@
+INFO:     Started server process [5372]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47576 - "OPTIONS /incidents/3/confirm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47577 - "GET /incidents?page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47579 - "GET /incidents/3/evidence-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47585 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47587 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47588 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47589 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47590 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47591 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47592 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47593 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47594 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47595 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47596 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47597 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47598 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47599 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47600 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47601 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47602 - "POST /predict/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51695 - "GET /incidents?type=missing_helmet&status=dismissed&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:15831 - "GET /incidents?type=missing_helmet&status=unverified_model_output&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33362 - "GET /incidents?type=missing_helmet&status=confirmed&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51695 - "GET /incidents?type=missing_vest&status=dismissed&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4109 - "GET /incidents?page=1&page_size=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1958 - "GET /incidents?type=missing_vest&status=unverified_model_output&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32615 - "GET /incidents?type=missing_vest&status=confirmed&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5326 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22300 - "GET /incidents?page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5326 - "GET /incidents/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22300 - "GET /incidents/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5326 - "GET /incidents?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57503 - "GET /incidents?type=missing_vest&page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57503 - "GET /incidents?date_from=2020-01-01&date_to=2020-01-31&page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57503 - "GET /incidents/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62629 - "GET /incidents/3/evidence-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40846 - "GET /incidents/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20913 - "GET /incidents/1/evidence-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40846 - "GET /incidents/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20913 - "GET /incidents/2/evidence-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40846 - "GET /incidents/9999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:40846 - "GET /incidents?status=confirmed&page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40846 - "GET /incidents?page=1&page_size=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40846 - "GET /incidents?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40846 - "GET /incidents/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45312 - "GET /incidents?page=1&page_size=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11513 - "GET /incidents?type=missing_helmet&status=unverified_model_output&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32153 - "GET /incidents?type=missing_helmet&status=confirmed&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24935 - "GET /incidents?type=missing_helmet&status=dismissed&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1955 - "GET /incidents?type=missing_vest&status=confirmed&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62594 - "GET /incidents?type=missing_vest&status=unverified_model_output&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45312 - "GET /incidents?type=missing_vest&status=dismissed&page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11513 - "GET /incidents?page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64505 - "GET /incidents/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32153 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents?type=missing_vest&page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents?date_from=2020-01-01&date_to=2020-01-31&page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14470 - "GET /incidents/3/evidence-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14470 - "GET /incidents/1/evidence-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14470 - "GET /incidents/2/evidence-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents/9999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:35257 - "GET /incidents?status=confirmed&page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents?page=1&page_size=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35257 - "GET /incidents/3 HTTP/1.1" 200 OK

@@ -1,0 +1,329 @@
+{
+  "status": "success",
+  "filename": "construction.jpg",
+  "person_count": 4,
+  "ppe_detection_count": 8,
+  "people": [
+    {
+      "person_id": 1,
+      "person_box": [
+        1043.1978759765625,
+        254.91452026367188,
+        1492.6312255859375,
+        1016.341796875
+      ],
+      "person_confidence": 0.918816089630127,
+      "helmet_status": "UNKNOWN",
+      "vest_status": "PRESENT",
+      "associated_ppe": [
+        {
+          "detection_id": 2,
+          "class_name": "Vest",
+          "box": [
+            1078.8687744140625,
+            443.9054870605469,
+            1417.5072021484375,
+            899.2218017578125
+          ],
+          "confidence": 0.879691481590271,
+          "region_overlap": 0.9227669664583417
+        },
+        {
+          "detection_id": 7,
+          "class_name": "Helmet",
+          "box": [
+            1112.495361328125,
+            252.34213256835938,
+            1280.2667236328125,
+            442.35137939453125
+          ],
+          "confidence": 0.4767109453678131,
+          "region_overlap": 0.9864617762646792
+        }
+      ],
+      "explanations": {
+        "helmet": [
+          "Detection 7 is below the confidence threshold",
+          "No sufficiently confident associated evidence"
+        ],
+        "vest": []
+      }
+    },
+    {
+      "person_id": 2,
+      "person_box": [
+        737.9533081054688,
+        274.3231506347656,
+        1086.9273681640625,
+        1013.6771240234375
+      ],
+      "person_confidence": 0.9064181447029114,
+      "helmet_status": "MISSING",
+      "vest_status": "MISSING",
+      "associated_ppe": [
+        {
+          "detection_id": 1,
+          "class_name": "NoVest",
+          "box": [
+            749.4022216796875,
+            450.6515197753906,
+            1074.6531982421875,
+            870.616943359375
+          ],
+          "confidence": 0.9086240530014038,
+          "region_overlap": 0.9885452140973463
+        },
+        {
+          "detection_id": 5,
+          "class_name": "NoHelmet",
+          "box": [
+            803.5501708984375,
+            268.8156433105469,
+            952.25537109375,
+            448.1396789550781
+          ],
+          "confidence": 0.7996832132339478,
+          "region_overlap": 0.9692874002950942
+        }
+      ],
+      "explanations": {
+        "helmet": [],
+        "vest": []
+      }
+    },
+    {
+      "person_id": 3,
+      "person_box": [
+        350.9623718261719,
+        223.64727783203125,
+        803.6981811523438,
+        1011.60595703125
+      ],
+      "person_confidence": 0.8891431093215942,
+      "helmet_status": "PRESENT",
+      "vest_status": "PRESENT",
+      "associated_ppe": [
+        {
+          "detection_id": 3,
+          "class_name": "Vest",
+          "box": [
+            358.42303466796875,
+            427.0228271484375,
+            680.0383911132812,
+            868.7359619140625
+          ],
+          "confidence": 0.8678233027458191,
+          "region_overlap": 0.9666712633970741
+        },
+        {
+          "detection_id": 6,
+          "class_name": "Helmet",
+          "box": [
+            434.5243835449219,
+            224.57861328125,
+            617.704345703125,
+            426.5990295410156
+          ],
+          "confidence": 0.5982691049575806,
+          "region_overlap": 1.0
+        }
+      ],
+      "explanations": {
+        "helmet": [],
+        "vest": []
+      }
+    },
+    {
+      "person_id": 4,
+      "person_box": [
+        0.7925171256065369,
+        166.03981018066406,
+        451.083251953125,
+        1013.2100219726562
+      ],
+      "person_confidence": 0.8817692995071411,
+      "helmet_status": "UNKNOWN",
+      "vest_status": "PRESENT",
+      "associated_ppe": [
+        {
+          "detection_id": 4,
+          "class_name": "Vest",
+          "box": [
+            3.7436280250549316,
+            402.355224609375,
+            346.8114929199219,
+            915.927978515625
+          ],
+          "confidence": 0.8553237915039062,
+          "region_overlap": 0.8595096831898171
+        },
+        {
+          "detection_id": 8,
+          "class_name": "Helmet",
+          "box": [
+            127.62133026123047,
+            166.9345703125,
+            333.9441223144531,
+            387.32855224609375
+          ],
+          "confidence": 0.3327316343784332,
+          "region_overlap": 1.0
+        }
+      ],
+      "explanations": {
+        "helmet": [
+          "Detection 8 is below the confidence threshold",
+          "No sufficiently confident associated evidence"
+        ],
+        "vest": []
+      }
+    }
+  ],
+  "ppe_detections": [
+    {
+      "class_name": "NoVest",
+      "confidence": 0.9086240530014038,
+      "box": [
+        749.4022216796875,
+        450.6515197753906,
+        1074.6531982421875,
+        870.616943359375
+      ]
+    },
+    {
+      "class_name": "Vest",
+      "confidence": 0.879691481590271,
+      "box": [
+        1078.8687744140625,
+        443.9054870605469,
+        1417.5072021484375,
+        899.2218017578125
+      ]
+    },
+    {
+      "class_name": "Vest",
+      "confidence": 0.8678233027458191,
+      "box": [
+        358.42303466796875,
+        427.0228271484375,
+        680.0383911132812,
+        868.7359619140625
+      ]
+    },
+    {
+      "class_name": "Vest",
+      "confidence": 0.8553237915039062,
+      "box": [
+        3.7436280250549316,
+        402.355224609375,
+        346.8114929199219,
+        915.927978515625
+      ]
+    },
+    {
+      "class_name": "NoHelmet",
+      "confidence": 0.7996832132339478,
+      "box": [
+        803.5501708984375,
+        268.8156433105469,
+        952.25537109375,
+        448.1396789550781
+      ]
+    },
+    {
+      "class_name": "Helmet",
+      "confidence": 0.5982691049575806,
+      "box": [
+        434.5243835449219,
+        224.57861328125,
+        617.704345703125,
+        426.5990295410156
+      ]
+    },
+    {
+      "class_name": "Helmet",
+      "confidence": 0.4767109453678131,
+      "box": [
+        1112.495361328125,
+        252.34213256835938,
+        1280.2667236328125,
+        442.35137939453125
+      ]
+    },
+    {
+      "class_name": "Helmet",
+      "confidence": 0.3327316343784332,
+      "box": [
+        127.62133026123047,
+        166.9345703125,
+        333.9441223144531,
+        387.32855224609375
+      ]
+    }
+  ],
+  "incidents": [
+    {
+      "timestamp_seconds": 0.0,
+      "frame_index": 0,
+      "person_id": 2,
+      "dedup_person_id": 2,
+      "person_box": [
+        737.9533081054688,
+        274.3231506347656,
+        1086.9273681640625,
+        1013.6771240234375
+      ],
+      "person_confidence": 0.9064181447029114,
+      "ppe_type": "helmet",
+      "decision": "MISSING",
+      "confidence": 0.7996832132339478,
+      "evidence": [
+        {
+          "detection_id": 5,
+          "class_name": "NoHelmet",
+          "box": [
+            803.5501708984375,
+            268.8156433105469,
+            952.25537109375,
+            448.1396789550781
+          ],
+          "confidence": 0.7996832132339478,
+          "region_overlap": 0.9692874002950942
+        }
+      ],
+      "review_status": "unverified_model_output"
+    },
+    {
+      "timestamp_seconds": 0.0,
+      "frame_index": 0,
+      "person_id": 2,
+      "dedup_person_id": 2,
+      "person_box": [
+        737.9533081054688,
+        274.3231506347656,
+        1086.9273681640625,
+        1013.6771240234375
+      ],
+      "person_confidence": 0.9064181447029114,
+      "ppe_type": "vest",
+      "decision": "MISSING",
+      "confidence": 0.9086240530014038,
+      "evidence": [
+        {
+          "detection_id": 1,
+          "class_name": "NoVest",
+          "box": [
+            749.4022216796875,
+            450.6515197753906,
+            1074.6531982421875,
+            870.616943359375
+          ],
+          "confidence": 0.9086240530014038,
+          "region_overlap": 0.9885452140973463
+        }
+      ],
+      "review_status": "unverified_model_output"
+    }
+  ],
+  "note": "Single-image analysis; no persistent person tracking."
+}
