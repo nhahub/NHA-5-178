@@ -1,3 +1,0 @@
-OVERVIEW error Could not load incident statistics |  | Cannot reach the API at http://127.0.0.1:8001. Check that the backend is running. |  | network_error | Try again
-HEALTH API unreachable
-DETAIL error Could not load incident #1 |  | Cannot reach the API at http://127.0.0.1:8001. Check that the backend is running. |  | network_error | Try again

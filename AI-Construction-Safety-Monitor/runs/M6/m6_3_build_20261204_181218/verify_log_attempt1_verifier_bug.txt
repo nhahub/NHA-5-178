@@ -1,7 +1,0 @@
-[     4s] manifest checked 0 mismatches
-[    49s] decoded {'train': 7762, 'valid': 326, 'test_clean_v2': 327}
-Traceback (most recent call last):
-  File "C:\My Files\depi-main\depi-main\AI-Construction-Safety-Monitor\runs\M6\m6_3_build_20261204_181218\scripts\build_ppe_m6_v1.py", line 425, in <module>
-    assert all(p.parent == DST / "train/images" and p.exists() for p in paths) and len(paths) == len(set(paths))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError

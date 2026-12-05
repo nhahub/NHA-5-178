@@ -1,8 +1,0 @@
-# Original README hashes (20261205_144659, before the documentation phase)
-outer   = depi-main/README.md
-project = depi-main/AI-Construction-Safety-Monitor/README.md
-e44270603c1cae267392678c2cde67a9c82743664156ccbd4c1ccdba82132633 *README.md
-f4df60e4257bdd95aac640e1b1efd0f21bf1e25a14e445dc039b1df07c56ac76 *AI-Construction-Safety-Monitor/README.md
-# backup copies
-e44270603c1cae267392678c2cde67a9c82743664156ccbd4c1ccdba82132633 *outer_README.md
-f4df60e4257bdd95aac640e1b1efd0f21bf1e25a14e445dc039b1df07c56ac76 *project_README.md

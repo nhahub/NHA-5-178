@@ -1,3 +1,0 @@
-10000images.jpg {'source_id': 1, 'created_incident_ids': [1], 'duplicate_incident_ids': [], 'review_status': 'unverified_model_output'}
-7777images.jpg {'source_id': 2, 'created_incident_ids': [2], 'duplicate_incident_ids': [], 'review_status': 'unverified_model_output'}
-scene_03.jpg {'source_id': 3, 'created_incident_ids': [3, 4], 'duplicate_incident_ids': [], 'review_status': 'unverified_model_output'}

@@ -1,3 +1,0 @@
-Connected: mysql+pymysql://root@127.0.0.1:3306/safety_monitor?charset=utf8mb4
-Tables: evidence, incidents, sources
-Evidence directory: C:\My Files\depi-main\depi-main\AI-Construction-Safety-Monitor\runs\evidence

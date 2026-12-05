@@ -1,8 +1,0 @@
-+----+----------------+-------------------------+-------------------------------+---------------------+----------------------------------------------------+
-| id | incident_type  | review_status           | reviewed_by                   | reviewed_at         | review_note                                        |
-+----+----------------+-------------------------+-------------------------------+---------------------+----------------------------------------------------+
-|  1 | missing_helmet | confirmed               | Site Supervisor               | 2026-12-02 21:57:35 | Worker on site without a helmet.                   |
-|  2 | missing_vest   | dismissed               | Unnamed reviewer (dashboard)  | 2026-12-02 21:57:36 | Vest is present but partly hidden; false positive. |
-|  3 | missing_vest   | confirmed               | Other supervisor (E2E script) | 2026-12-02 21:57:36 | NULL                                               |
-|  4 | missing_vest   | unverified_model_output | NULL                          | NULL                | NULL                                               |
-+----+----------------+-------------------------+-------------------------------+---------------------+----------------------------------------------------+

@@ -1,5 +1,0 @@
-[    36s] copied 2000 / 8415
-[    68s] copied 4000 / 8415
-[   100s] copied 6000 / 8415
-[   133s] copied 8000 / 8415
-[   141s] build done 8415 image/label pairs
